@@ -1,0 +1,22 @@
+.vscode
+__pycache__/
+*.asc
+.idea
+tmp/
+.venv/
+logs/
+results/
+
+# Large local artifacts and generated dependencies are intentionally excluded
+# from the lightweight code upload.
+wasi-sdk-*/
+WasmEdge-*-Linux/
+*.h5
+*.mp4
+*.avi
+*.tar
+*.tar.gz
+benchmark/fileprocessing/start/text/sample.md
+real/video/ffmpeg-sources/
+real/video/ffmpeg-build/
+real/video/data/

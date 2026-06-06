@@ -1,0 +1,4 @@
+COUCHDB_URL = "http://openwhisk:openwhisk@192.168.103.110:5984/"
+REDIS_HOST = "127.0.0.1"
+REDIS_PORT = 6379
+REDIS_DB = 0

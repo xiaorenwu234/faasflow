@@ -1,0 +1,3088 @@
+global_input:
+  cefe523a-006b-4013-a2c0-e34017f1f918.sfq: &id001
+    type: pass
+    value:
+      function: INPUT
+      parameter: cefe523a-006b-4013-a2c0-e34017f1f918.sfq
+    size: 535753
+  e4343ba4-0ac7-4ddd-b696-94870d07f05emaq: &id002
+    type: pass
+    value:
+      function: INPUT
+      parameter: e4343ba4-0ac7-4ddd-b696-94870d07f05emaq
+    size: 513
+  6cdd89d2-23e3-4e48-afcd-6723727b8e8emaqindex: &id003
+    type: pass
+    value:
+      function: INPUT
+      parameter: 6cdd89d2-23e3-4e48-afcd-6723727b8e8emaqindex
+    size: 355
+  6d6000c0-a1ba-485f-8693-858107f1c227maq: &id004
+    type: pass
+    value:
+      function: INPUT
+      parameter: 6d6000c0-a1ba-485f-8693-858107f1c227maq
+    size: 513
+  298034f3-ca7b-48f7-a0a2-e0f118fa6c8emaqindex: &id005
+    type: pass
+    value:
+      function: INPUT
+      parameter: 298034f3-ca7b-48f7-a0a2-e0f118fa6c8emaqindex
+    size: 355
+  b474cc73-cc1c-461b-aea2-ce38840e9a5fmaq: &id006
+    type: pass
+    value:
+      function: INPUT
+      parameter: b474cc73-cc1c-461b-aea2-ce38840e9a5fmaq
+    size: 513
+  60c8d012-3a0c-48d7-95f4-f012af974c11maqindex: &id007
+    type: pass
+    value:
+      function: INPUT
+      parameter: 60c8d012-3a0c-48d7-95f4-f012af974c11maqindex
+    size: 355
+  5892c30a-e7c0-40b2-869a-bac577ef8e47.bfa: &id008
+    type: pass
+    value:
+      function: INPUT
+      parameter: 5892c30a-e7c0-40b2-869a-bac577ef8e47.bfa
+    size: 140833
+  61ed7e0b-0046-40ca-b168-7d31e8205b38maq: &id009
+    type: pass
+    value:
+      function: INPUT
+      parameter: 61ed7e0b-0046-40ca-b168-7d31e8205b38maq
+    size: 513
+  8a9490c7-e332-438c-8912-dbe2e02f3131maqindex: &id010
+    type: pass
+    value:
+      function: INPUT
+      parameter: 8a9490c7-e332-438c-8912-dbe2e02f3131maqindex
+    size: 355
+  9b8a5a40-79b1-4b8e-bc61-1a42819b3aa9maq: &id011
+    type: pass
+    value:
+      function: INPUT
+      parameter: 9b8a5a40-79b1-4b8e-bc61-1a42819b3aa9maq
+    size: 513
+  fe7d771e-db8e-4ded-9a81-7e5478d351a7maqindex: &id012
+    type: pass
+    value:
+      function: INPUT
+      parameter: fe7d771e-db8e-4ded-9a81-7e5478d351a7maqindex
+    size: 355
+  7435aea5-96b8-461b-8417-88572fcf0130maq: &id013
+    type: pass
+    value:
+      function: INPUT
+      parameter: 7435aea5-96b8-461b-8417-88572fcf0130maq
+    size: 513
+  dded1b03-ca3e-46fe-b2b3-7d852b2a290cmaqindex: &id014
+    type: pass
+    value:
+      function: INPUT
+      parameter: dded1b03-ca3e-46fe-b2b3-7d852b2a290cmaqindex
+    size: 355
+  1e29b762-84b2-4254-ba7a-e971f771dd0f.bfa: &id015
+    type: pass
+    value:
+      function: INPUT
+      parameter: 1e29b762-84b2-4254-ba7a-e971f771dd0f.bfa
+    size: 140833
+  92f4e36e-a618-4604-8ba3-c840d461cc85maq: &id016
+    type: pass
+    value:
+      function: INPUT
+      parameter: 92f4e36e-a618-4604-8ba3-c840d461cc85maq
+    size: 513
+  9b1b43cf-8d57-4a0b-ac8f-e2ade36757dbmaqindex: &id017
+    type: pass
+    value:
+      function: INPUT
+      parameter: 9b1b43cf-8d57-4a0b-ac8f-e2ade36757dbmaqindex
+    size: 355
+  cc38e039-ae88-4cc5-8956-558807220338maq: &id018
+    type: pass
+    value:
+      function: INPUT
+      parameter: cc38e039-ae88-4cc5-8956-558807220338maq
+    size: 513
+  d892a0d9-158f-453e-9eff-3d65219057b4maqindex: &id019
+    type: pass
+    value:
+      function: INPUT
+      parameter: d892a0d9-158f-453e-9eff-3d65219057b4maqindex
+    size: 355
+  c6b3fb23-8b9b-4a37-a65f-e39f92ea5c17maq: &id020
+    type: pass
+    value:
+      function: INPUT
+      parameter: c6b3fb23-8b9b-4a37-a65f-e39f92ea5c17maq
+    size: 513
+  b66218e0-efd1-48ad-b474-504061edcab8maqindex: &id021
+    type: pass
+    value:
+      function: INPUT
+      parameter: b66218e0-efd1-48ad-b474-504061edcab8maqindex
+    size: 355
+  457dd6e1-5958-498e-b743-665f147e7643.bfa: &id022
+    type: pass
+    value:
+      function: INPUT
+      parameter: 457dd6e1-5958-498e-b743-665f147e7643.bfa
+    size: 140833
+  a141fefe-35f0-421c-baf3-5d733ebe7a94maq: &id023
+    type: pass
+    value:
+      function: INPUT
+      parameter: a141fefe-35f0-421c-baf3-5d733ebe7a94maq
+    size: 513
+  d10fa21e-62f6-4469-817e-9141ae91e5d6maqindex: &id024
+    type: pass
+    value:
+      function: INPUT
+      parameter: d10fa21e-62f6-4469-817e-9141ae91e5d6maqindex
+    size: 355
+  688e671f-677f-4680-8dd8-02922c666edamaq: &id025
+    type: pass
+    value:
+      function: INPUT
+      parameter: 688e671f-677f-4680-8dd8-02922c666edamaq
+    size: 513
+  42944a0c-7f5b-4b59-be95-4f282950e40dmaqindex: &id026
+    type: pass
+    value:
+      function: INPUT
+      parameter: 42944a0c-7f5b-4b59-be95-4f282950e40dmaqindex
+    size: 355
+  9c8e722a-0867-4a67-b349-3cf03af94dc6maq: &id027
+    type: pass
+    value:
+      function: INPUT
+      parameter: 9c8e722a-0867-4a67-b349-3cf03af94dc6maq
+    size: 513
+  84ff798e-331d-4092-9051-3094e60be4c4maqindex: &id028
+    type: pass
+    value:
+      function: INPUT
+      parameter: 84ff798e-331d-4092-9051-3094e60be4c4maqindex
+    size: 355
+  e4a3ca9c-cf25-46e5-baa7-a37040b19f91.bfa: &id029
+    type: pass
+    value:
+      function: INPUT
+      parameter: e4a3ca9c-cf25-46e5-baa7-a37040b19f91.bfa
+    size: 140833
+  36899e44-b54c-43f7-b9f6-146ac3e98bf2maq: &id030
+    type: pass
+    value:
+      function: INPUT
+      parameter: 36899e44-b54c-43f7-b9f6-146ac3e98bf2maq
+    size: 513
+  ee540572-0be7-4a15-913f-e5ee636457camaqindex: &id031
+    type: pass
+    value:
+      function: INPUT
+      parameter: ee540572-0be7-4a15-913f-e5ee636457camaqindex
+    size: 355
+  dacb0892-d61b-459a-a620-83f5ead04237maq: &id032
+    type: pass
+    value:
+      function: INPUT
+      parameter: dacb0892-d61b-459a-a620-83f5ead04237maq
+    size: 513
+  dd0b2597-5cbd-445d-84e9-acffd5d75c97maqindex: &id033
+    type: pass
+    value:
+      function: INPUT
+      parameter: dd0b2597-5cbd-445d-84e9-acffd5d75c97maqindex
+    size: 355
+  4bcd725b-dc38-4484-95f7-1559c048c62fmaq: &id034
+    type: pass
+    value:
+      function: INPUT
+      parameter: 4bcd725b-dc38-4484-95f7-1559c048c62fmaq
+    size: 513
+  d1d8dc72-4a1b-4d92-aca8-22580b4cd7acmaqindex: &id035
+    type: pass
+    value:
+      function: INPUT
+      parameter: d1d8dc72-4a1b-4d92-aca8-22580b4cd7acmaqindex
+    size: 355
+  2875c451-9b40-47ab-8eea-12223338fd85.bfa: &id036
+    type: pass
+    value:
+      function: INPUT
+      parameter: 2875c451-9b40-47ab-8eea-12223338fd85.bfa
+    size: 140833
+  e95fdb87-a20e-4bab-83f7-23fc9cafd19dmaq: &id037
+    type: pass
+    value:
+      function: INPUT
+      parameter: e95fdb87-a20e-4bab-83f7-23fc9cafd19dmaq
+    size: 513
+  bcbbdbb7-db63-4993-b8f2-7c579ef9651fmaqindex: &id038
+    type: pass
+    value:
+      function: INPUT
+      parameter: bcbbdbb7-db63-4993-b8f2-7c579ef9651fmaqindex
+    size: 355
+  4d811aa8-4d92-482e-adaa-50c345654382.sfq: &id039
+    type: pass
+    value:
+      function: INPUT
+      parameter: 4d811aa8-4d92-482e-adaa-50c345654382.sfq
+    size: 1238271
+  cf1d51d3-d604-49cf-b3cd-00eeb94afe62maq: &id040
+    type: pass
+    value:
+      function: INPUT
+      parameter: cf1d51d3-d604-49cf-b3cd-00eeb94afe62maq
+    size: 513
+  b69ebf5d-7566-43f8-9037-4b1f712a80a6maqindex: &id041
+    type: pass
+    value:
+      function: INPUT
+      parameter: b69ebf5d-7566-43f8-9037-4b1f712a80a6maqindex
+    size: 355
+  36ca78ad-59ef-481d-abdb-73c743f82d58maq: &id042
+    type: pass
+    value:
+      function: INPUT
+      parameter: 36ca78ad-59ef-481d-abdb-73c743f82d58maq
+    size: 513
+  bdcdafc6-2368-483f-8302-0627a9794f61maqindex: &id043
+    type: pass
+    value:
+      function: INPUT
+      parameter: bdcdafc6-2368-483f-8302-0627a9794f61maqindex
+    size: 355
+  57dc4002-8d69-4665-9966-e5520298395amaq: &id044
+    type: pass
+    value:
+      function: INPUT
+      parameter: 57dc4002-8d69-4665-9966-e5520298395amaq
+    size: 513
+  e58f6416-f0e2-4baf-b26a-26e8bf0fbfb8maqindex: &id045
+    type: pass
+    value:
+      function: INPUT
+      parameter: e58f6416-f0e2-4baf-b26a-26e8bf0fbfb8maqindex
+    size: 355
+  a6ae94d3-5381-4d4a-8b62-14ddeca05ee2.bfa: &id046
+    type: pass
+    value:
+      function: INPUT
+      parameter: a6ae94d3-5381-4d4a-8b62-14ddeca05ee2.bfa
+    size: 140833
+  3956f0b9-44b5-4773-883f-5569d5b33bf9maq: &id047
+    type: pass
+    value:
+      function: INPUT
+      parameter: 3956f0b9-44b5-4773-883f-5569d5b33bf9maq
+    size: 513
+  b27f6ed1-5a48-4a91-ad2d-93f02a49c994maqindex: &id048
+    type: pass
+    value:
+      function: INPUT
+      parameter: b27f6ed1-5a48-4a91-ad2d-93f02a49c994maqindex
+    size: 355
+  deb852c9-6c18-4eca-84f0-9be995cafb6amaq: &id049
+    type: pass
+    value:
+      function: INPUT
+      parameter: deb852c9-6c18-4eca-84f0-9be995cafb6amaq
+    size: 513
+  5907d6f3-9ec2-4505-8c1f-1c7d0ab30bedmaqindex: &id050
+    type: pass
+    value:
+      function: INPUT
+      parameter: 5907d6f3-9ec2-4505-8c1f-1c7d0ab30bedmaqindex
+    size: 355
+  7fc1d5fd-9168-4304-aa8f-e2fb10fa3a6amaq: &id051
+    type: pass
+    value:
+      function: INPUT
+      parameter: 7fc1d5fd-9168-4304-aa8f-e2fb10fa3a6amaq
+    size: 513
+  b6591bb8-ac2d-4bb6-9f1f-800fc84005bamaqindex: &id052
+    type: pass
+    value:
+      function: INPUT
+      parameter: b6591bb8-ac2d-4bb6-9f1f-800fc84005bamaqindex
+    size: 355
+  e669bb90-57c0-484e-ac8f-2cd5824794df.bfa: &id053
+    type: pass
+    value:
+      function: INPUT
+      parameter: e669bb90-57c0-484e-ac8f-2cd5824794df.bfa
+    size: 140833
+  844c9e3f-5ed5-4b50-83c4-12c181881957maq: &id054
+    type: pass
+    value:
+      function: INPUT
+      parameter: 844c9e3f-5ed5-4b50-83c4-12c181881957maq
+    size: 513
+  33daa54b-51d6-470f-839c-e6ae65382f93maqindex: &id055
+    type: pass
+    value:
+      function: INPUT
+      parameter: 33daa54b-51d6-470f-839c-e6ae65382f93maqindex
+    size: 355
+  9a9d4602-50ab-479a-8982-f5918125289amaq: &id056
+    type: pass
+    value:
+      function: INPUT
+      parameter: 9a9d4602-50ab-479a-8982-f5918125289amaq
+    size: 513
+  c5509206-ab46-4f70-97a4-cf923bfad76dmaqindex: &id057
+    type: pass
+    value:
+      function: INPUT
+      parameter: c5509206-ab46-4f70-97a4-cf923bfad76dmaqindex
+    size: 355
+  706da548-1587-4a4b-9689-3ed6b5f0fca1maq: &id058
+    type: pass
+    value:
+      function: INPUT
+      parameter: 706da548-1587-4a4b-9689-3ed6b5f0fca1maq
+    size: 513
+  7d8753ed-4df0-4414-870e-9b40962cf890maqindex: &id059
+    type: pass
+    value:
+      function: INPUT
+      parameter: 7d8753ed-4df0-4414-870e-9b40962cf890maqindex
+    size: 355
+  47d5ba11-4d4a-4f0b-987f-1a3446e18fae.bfa: &id060
+    type: pass
+    value:
+      function: INPUT
+      parameter: 47d5ba11-4d4a-4f0b-987f-1a3446e18fae.bfa
+    size: 140833
+  d8978be7-c6db-4462-aeae-04b9a722db32maq: &id061
+    type: pass
+    value:
+      function: INPUT
+      parameter: d8978be7-c6db-4462-aeae-04b9a722db32maq
+    size: 513
+  735f891e-d807-4f75-838e-668417d3641amaqindex: &id062
+    type: pass
+    value:
+      function: INPUT
+      parameter: 735f891e-d807-4f75-838e-668417d3641amaqindex
+    size: 355
+  ff8ba8fe-783b-47f9-9ec1-54a702a38139maq: &id063
+    type: pass
+    value:
+      function: INPUT
+      parameter: ff8ba8fe-783b-47f9-9ec1-54a702a38139maq
+    size: 513
+  812b87ef-d5d3-43b1-917e-b1e21b5060f4maqindex: &id064
+    type: pass
+    value:
+      function: INPUT
+      parameter: 812b87ef-d5d3-43b1-917e-b1e21b5060f4maqindex
+    size: 355
+  615277c3-ea6d-4bf0-917c-2e616e66675cmaq: &id065
+    type: pass
+    value:
+      function: INPUT
+      parameter: 615277c3-ea6d-4bf0-917c-2e616e66675cmaq
+    size: 513
+  dadde530-e377-4e48-8ec7-b0fc01bb8509maqindex: &id066
+    type: pass
+    value:
+      function: INPUT
+      parameter: dadde530-e377-4e48-8ec7-b0fc01bb8509maqindex
+    size: 355
+  2fa28139-5186-4d51-b864-50f800b32082.bfa: &id067
+    type: pass
+    value:
+      function: INPUT
+      parameter: 2fa28139-5186-4d51-b864-50f800b32082.bfa
+    size: 140833
+  2f9ee25d-81b0-4bbb-9f80-aafb9734096dmaq: &id068
+    type: pass
+    value:
+      function: INPUT
+      parameter: 2f9ee25d-81b0-4bbb-9f80-aafb9734096dmaq
+    size: 513
+  22731c69-c34f-49ce-92d1-24b48aac0ef3maqindex: &id069
+    type: pass
+    value:
+      function: INPUT
+      parameter: 22731c69-c34f-49ce-92d1-24b48aac0ef3maqindex
+    size: 355
+  1b54d2a4-2391-4ba1-831e-32be751601ddmaq: &id070
+    type: pass
+    value:
+      function: INPUT
+      parameter: 1b54d2a4-2391-4ba1-831e-32be751601ddmaq
+    size: 513
+  62844048-7316-4655-b933-cd9ab2a0aa3dmaqindex: &id071
+    type: pass
+    value:
+      function: INPUT
+      parameter: 62844048-7316-4655-b933-cd9ab2a0aa3dmaqindex
+    size: 355
+  f899f129-f123-4c7f-a0ae-e935009e6093maq: &id072
+    type: pass
+    value:
+      function: INPUT
+      parameter: f899f129-f123-4c7f-a0ae-e935009e6093maq
+    size: 513
+  5ebf9146-b8aa-4df1-823a-e9bc30dc42a4maqindex: &id073
+    type: pass
+    value:
+      function: INPUT
+      parameter: 5ebf9146-b8aa-4df1-823a-e9bc30dc42a4maqindex
+    size: 355
+  88029333-1485-4306-899e-741a12fa4c04.bfa: &id074
+    type: pass
+    value:
+      function: INPUT
+      parameter: 88029333-1485-4306-899e-741a12fa4c04.bfa
+    size: 140833
+  249fb2b3-cffb-478a-98b2-249cfd6f1164maq: &id075
+    type: pass
+    value:
+      function: INPUT
+      parameter: 249fb2b3-cffb-478a-98b2-249cfd6f1164maq
+    size: 513
+  afcbcb3e-6477-4fd6-bb61-42919cb05f96maqindex: &id076
+    type: pass
+    value:
+      function: INPUT
+      parameter: afcbcb3e-6477-4fd6-bb61-42919cb05f96maqindex
+    size: 355
+  a0b82dce-5c4b-4c31-8d19-9cf9c388202c.sfq: &id077
+    type: pass
+    value:
+      function: INPUT
+      parameter: a0b82dce-5c4b-4c31-8d19-9cf9c388202c.sfq
+    size: 1716630
+  31c8e1d1-eb6a-48f0-a154-0d025f688d01maq: &id078
+    type: pass
+    value:
+      function: INPUT
+      parameter: 31c8e1d1-eb6a-48f0-a154-0d025f688d01maq
+    size: 513
+  05aad692-54b2-42af-a9bf-ae45b8a87bcemaqindex: &id079
+    type: pass
+    value:
+      function: INPUT
+      parameter: 05aad692-54b2-42af-a9bf-ae45b8a87bcemaqindex
+    size: 355
+  71303075-30b8-405f-9c86-d9e7eb4e1343maq: &id080
+    type: pass
+    value:
+      function: INPUT
+      parameter: 71303075-30b8-405f-9c86-d9e7eb4e1343maq
+    size: 513
+  b42cdfcb-5c8e-4e52-b4b3-acbdd8855eccmaqindex: &id081
+    type: pass
+    value:
+      function: INPUT
+      parameter: b42cdfcb-5c8e-4e52-b4b3-acbdd8855eccmaqindex
+    size: 355
+  0f8d9f35-42e5-4f61-990a-e4e1877b096emaq: &id082
+    type: pass
+    value:
+      function: INPUT
+      parameter: 0f8d9f35-42e5-4f61-990a-e4e1877b096emaq
+    size: 513
+  9813514c-be65-4fe3-bade-46d68f73d3cfmaqindex: &id083
+    type: pass
+    value:
+      function: INPUT
+      parameter: 9813514c-be65-4fe3-bade-46d68f73d3cfmaqindex
+    size: 355
+  5b14d1d5-fdc0-4ef6-94fa-56b8ac24d8bb.bfa: &id084
+    type: pass
+    value:
+      function: INPUT
+      parameter: 5b14d1d5-fdc0-4ef6-94fa-56b8ac24d8bb.bfa
+    size: 140833
+  aae4abef-9d20-40d7-a089-ab232da70590maq: &id085
+    type: pass
+    value:
+      function: INPUT
+      parameter: aae4abef-9d20-40d7-a089-ab232da70590maq
+    size: 513
+  159605a2-4c47-464b-a1e1-c9abaa2b7fa0maqindex: &id086
+    type: pass
+    value:
+      function: INPUT
+      parameter: 159605a2-4c47-464b-a1e1-c9abaa2b7fa0maqindex
+    size: 355
+  7a39c851-dda9-484d-84c4-ccb74f117998maq: &id087
+    type: pass
+    value:
+      function: INPUT
+      parameter: 7a39c851-dda9-484d-84c4-ccb74f117998maq
+    size: 513
+  16dfc750-553d-4fc9-9aee-e9fe38b48dffmaqindex: &id088
+    type: pass
+    value:
+      function: INPUT
+      parameter: 16dfc750-553d-4fc9-9aee-e9fe38b48dffmaqindex
+    size: 355
+  73b3395a-7b6c-49c6-863e-f512cb9037f6maq: &id089
+    type: pass
+    value:
+      function: INPUT
+      parameter: 73b3395a-7b6c-49c6-863e-f512cb9037f6maq
+    size: 513
+  058e9305-ab52-404c-8735-cb400110aafdmaqindex: &id090
+    type: pass
+    value:
+      function: INPUT
+      parameter: 058e9305-ab52-404c-8735-cb400110aafdmaqindex
+    size: 355
+  1e5030fd-eff9-4016-b9ab-bbd29524c208.bfa: &id091
+    type: pass
+    value:
+      function: INPUT
+      parameter: 1e5030fd-eff9-4016-b9ab-bbd29524c208.bfa
+    size: 140833
+  ff49a6d0-76ac-47c0-b034-22ce7d4bd823maq: &id092
+    type: pass
+    value:
+      function: INPUT
+      parameter: ff49a6d0-76ac-47c0-b034-22ce7d4bd823maq
+    size: 513
+  f52d3b85-0903-4334-90dc-fbe241a417b2maqindex: &id093
+    type: pass
+    value:
+      function: INPUT
+      parameter: f52d3b85-0903-4334-90dc-fbe241a417b2maqindex
+    size: 355
+  d00fa764-1984-43db-a5ed-80401d17899cmaq: &id094
+    type: pass
+    value:
+      function: INPUT
+      parameter: d00fa764-1984-43db-a5ed-80401d17899cmaq
+    size: 513
+  594faa19-3041-46c3-9963-80553e4a41c1maqindex: &id095
+    type: pass
+    value:
+      function: INPUT
+      parameter: 594faa19-3041-46c3-9963-80553e4a41c1maqindex
+    size: 355
+  fa2c9efa-5a5a-4b78-9b51-15e32268dca5maq: &id096
+    type: pass
+    value:
+      function: INPUT
+      parameter: fa2c9efa-5a5a-4b78-9b51-15e32268dca5maq
+    size: 513
+  43c684e6-3cad-46fd-80b7-d39af8e77885maqindex: &id097
+    type: pass
+    value:
+      function: INPUT
+      parameter: 43c684e6-3cad-46fd-80b7-d39af8e77885maqindex
+    size: 355
+  4ef6b8c6-9c59-422b-be49-43bb009b38f8.bfa: &id098
+    type: pass
+    value:
+      function: INPUT
+      parameter: 4ef6b8c6-9c59-422b-be49-43bb009b38f8.bfa
+    size: 140833
+  a768b94a-50db-475c-b06c-8cddec86e8demaq: &id099
+    type: pass
+    value:
+      function: INPUT
+      parameter: a768b94a-50db-475c-b06c-8cddec86e8demaq
+    size: 513
+  d319bcd9-2c1f-4834-af44-f279359c91a3maqindex: &id100
+    type: pass
+    value:
+      function: INPUT
+      parameter: d319bcd9-2c1f-4834-af44-f279359c91a3maqindex
+    size: 355
+  6d3c5989-e730-4a77-9107-a36da4b0bfd9maq: &id101
+    type: pass
+    value:
+      function: INPUT
+      parameter: 6d3c5989-e730-4a77-9107-a36da4b0bfd9maq
+    size: 513
+  daca9cf9-7385-41b0-b913-09aad88b10cdmaqindex: &id102
+    type: pass
+    value:
+      function: INPUT
+      parameter: daca9cf9-7385-41b0-b913-09aad88b10cdmaqindex
+    size: 355
+  3f886537-3ca8-4bdf-bd3a-b809ebefa8bamaq: &id103
+    type: pass
+    value:
+      function: INPUT
+      parameter: 3f886537-3ca8-4bdf-bd3a-b809ebefa8bamaq
+    size: 513
+  45044e0c-1231-402b-b2e2-98c648b5f6a7maqindex: &id104
+    type: pass
+    value:
+      function: INPUT
+      parameter: 45044e0c-1231-402b-b2e2-98c648b5f6a7maqindex
+    size: 355
+  ee1f7292-1de0-4d7c-81bc-ed7ba646d0c6.bfa: &id105
+    type: pass
+    value:
+      function: INPUT
+      parameter: ee1f7292-1de0-4d7c-81bc-ed7ba646d0c6.bfa
+    size: 140833
+  a431415b-7b02-4685-b274-6aea488b5beamaq: &id106
+    type: pass
+    value:
+      function: INPUT
+      parameter: a431415b-7b02-4685-b274-6aea488b5beamaq
+    size: 513
+  2c0d4c8a-c961-44e6-9e2d-f8752e4aec97maqindex: &id107
+    type: pass
+    value:
+      function: INPUT
+      parameter: 2c0d4c8a-c961-44e6-9e2d-f8752e4aec97maqindex
+    size: 355
+  03757f4f-ccbd-45dd-8fbe-9492459a1592maq: &id108
+    type: pass
+    value:
+      function: INPUT
+      parameter: 03757f4f-ccbd-45dd-8fbe-9492459a1592maq
+    size: 513
+  413196d1-2bca-44a5-81aa-1bd8803ed124maqindex: &id109
+    type: pass
+    value:
+      function: INPUT
+      parameter: 413196d1-2bca-44a5-81aa-1bd8803ed124maqindex
+    size: 355
+  14cf39f2-2e22-4dec-8634-6727311e5a93maq: &id110
+    type: pass
+    value:
+      function: INPUT
+      parameter: 14cf39f2-2e22-4dec-8634-6727311e5a93maq
+    size: 513
+  96aff3f2-642d-4259-b725-61a2e20cc91cmaqindex: &id111
+    type: pass
+    value:
+      function: INPUT
+      parameter: 96aff3f2-642d-4259-b725-61a2e20cc91cmaqindex
+    size: 355
+  5deb64bc-342b-4f82-a0b9-4d8360689b5d.bfa: &id112
+    type: pass
+    value:
+      function: INPUT
+      parameter: 5deb64bc-342b-4f82-a0b9-4d8360689b5d.bfa
+    size: 140833
+  b9137cc8-bd63-4865-b7aa-7ce13a82155emaq: &id113
+    type: pass
+    value:
+      function: INPUT
+      parameter: b9137cc8-bd63-4865-b7aa-7ce13a82155emaq
+    size: 513
+  1c7042f9-9a49-43c4-bb42-d3179fff6b16maqindex: &id114
+    type: pass
+    value:
+      function: INPUT
+      parameter: 1c7042f9-9a49-43c4-bb42-d3179fff6b16maqindex
+    size: 355
+  60eced2e-1fee-4ef2-b246-cecb0d85154a.sfq: &id115
+    type: pass
+    value:
+      function: INPUT
+      parameter: 60eced2e-1fee-4ef2-b246-cecb0d85154a.sfq
+    size: 171699
+  f7649be7-1e16-46f7-bdb0-25ae39b32645maq: &id116
+    type: pass
+    value:
+      function: INPUT
+      parameter: f7649be7-1e16-46f7-bdb0-25ae39b32645maq
+    size: 513
+  fde48ce1-d5ca-4c19-aa6f-271c47cc32bfmaqindex: &id117
+    type: pass
+    value:
+      function: INPUT
+      parameter: fde48ce1-d5ca-4c19-aa6f-271c47cc32bfmaqindex
+    size: 355
+  c62cfc91-a732-4dd2-9abb-dc0f1224220fmaq: &id118
+    type: pass
+    value:
+      function: INPUT
+      parameter: c62cfc91-a732-4dd2-9abb-dc0f1224220fmaq
+    size: 513
+  fd23b844-da27-49cf-89a5-da4130a3edb9maqindex: &id119
+    type: pass
+    value:
+      function: INPUT
+      parameter: fd23b844-da27-49cf-89a5-da4130a3edb9maqindex
+    size: 355
+  22eb233f-c32e-4d7e-b5a7-7091fc8355c3maq: &id120
+    type: pass
+    value:
+      function: INPUT
+      parameter: 22eb233f-c32e-4d7e-b5a7-7091fc8355c3maq
+    size: 513
+  b358dcb8-dd55-4cc0-af8e-fb37101a95e1maqindex: &id121
+    type: pass
+    value:
+      function: INPUT
+      parameter: b358dcb8-dd55-4cc0-af8e-fb37101a95e1maqindex
+    size: 355
+  b3484f74-0edf-4f3f-b1e0-9611fa5d19bf.bfa: &id122
+    type: pass
+    value:
+      function: INPUT
+      parameter: b3484f74-0edf-4f3f-b1e0-9611fa5d19bf.bfa
+    size: 140833
+  1cf4ee80-bab6-486a-96ad-3b001c37da6cmaq: &id123
+    type: pass
+    value:
+      function: INPUT
+      parameter: 1cf4ee80-bab6-486a-96ad-3b001c37da6cmaq
+    size: 513
+  a0475d4a-6569-4536-b422-704406a0c960maqindex: &id124
+    type: pass
+    value:
+      function: INPUT
+      parameter: a0475d4a-6569-4536-b422-704406a0c960maqindex
+    size: 355
+  8cbf7a88-326e-46ea-83be-de0fd19ba85amaq: &id125
+    type: pass
+    value:
+      function: INPUT
+      parameter: 8cbf7a88-326e-46ea-83be-de0fd19ba85amaq
+    size: 513
+  3e3524ba-de10-4a48-8de0-bcce59190608maqindex: &id126
+    type: pass
+    value:
+      function: INPUT
+      parameter: 3e3524ba-de10-4a48-8de0-bcce59190608maqindex
+    size: 355
+  45348023-6f38-4c38-a291-4f68d4fcee24maq: &id127
+    type: pass
+    value:
+      function: INPUT
+      parameter: 45348023-6f38-4c38-a291-4f68d4fcee24maq
+    size: 513
+  089e5bce-0b43-4270-bb3b-45d350521713maqindex: &id128
+    type: pass
+    value:
+      function: INPUT
+      parameter: 089e5bce-0b43-4270-bb3b-45d350521713maqindex
+    size: 355
+  7f028196-b92f-4ae4-bbc7-d842ec4dba6f.bfa: &id129
+    type: pass
+    value:
+      function: INPUT
+      parameter: 7f028196-b92f-4ae4-bbc7-d842ec4dba6f.bfa
+    size: 140833
+  db1ed812-f401-4e12-b412-95d7af51424emaq: &id130
+    type: pass
+    value:
+      function: INPUT
+      parameter: db1ed812-f401-4e12-b412-95d7af51424emaq
+    size: 513
+  80c307a7-fd7b-410f-bb9f-c89f63df005cmaqindex: &id131
+    type: pass
+    value:
+      function: INPUT
+      parameter: 80c307a7-fd7b-410f-bb9f-c89f63df005cmaqindex
+    size: 355
+  58595f0a-90fc-4526-85d1-152a415e9a90maq: &id132
+    type: pass
+    value:
+      function: INPUT
+      parameter: 58595f0a-90fc-4526-85d1-152a415e9a90maq
+    size: 513
+  de852237-3428-4dd5-92ac-bb69246d73bbmaqindex: &id133
+    type: pass
+    value:
+      function: INPUT
+      parameter: de852237-3428-4dd5-92ac-bb69246d73bbmaqindex
+    size: 355
+  494a2245-e9c2-4155-89f2-2ca6ca5d5af3maq: &id134
+    type: pass
+    value:
+      function: INPUT
+      parameter: 494a2245-e9c2-4155-89f2-2ca6ca5d5af3maq
+    size: 513
+  62b32487-de79-47fd-b36e-3e1bf024f779maqindex: &id135
+    type: pass
+    value:
+      function: INPUT
+      parameter: 62b32487-de79-47fd-b36e-3e1bf024f779maqindex
+    size: 355
+  afe21cbd-74a8-4965-8357-06c60354d99e.bfa: &id136
+    type: pass
+    value:
+      function: INPUT
+      parameter: afe21cbd-74a8-4965-8357-06c60354d99e.bfa
+    size: 140833
+  8be35fdf-54ed-4c5c-ab21-0e05178fde11maq: &id137
+    type: pass
+    value:
+      function: INPUT
+      parameter: 8be35fdf-54ed-4c5c-ab21-0e05178fde11maq
+    size: 513
+  aeba1dce-cea3-42d6-bf33-17f7854ca8bfmaqindex: &id138
+    type: pass
+    value:
+      function: INPUT
+      parameter: aeba1dce-cea3-42d6-bf33-17f7854ca8bfmaqindex
+    size: 355
+  0ed12cd1-77ee-4483-8fef-dd12bcc8e4eemaq: &id139
+    type: pass
+    value:
+      function: INPUT
+      parameter: 0ed12cd1-77ee-4483-8fef-dd12bcc8e4eemaq
+    size: 513
+  2bc841a7-b218-4434-a28f-ce993d056206maqindex: &id140
+    type: pass
+    value:
+      function: INPUT
+      parameter: 2bc841a7-b218-4434-a28f-ce993d056206maqindex
+    size: 355
+  01d30158-6397-49a8-8c7b-bdc681d09933maq: &id141
+    type: pass
+    value:
+      function: INPUT
+      parameter: 01d30158-6397-49a8-8c7b-bdc681d09933maq
+    size: 513
+  adced4db-6d45-4af3-bfa5-b61e637b4e1bmaqindex: &id142
+    type: pass
+    value:
+      function: INPUT
+      parameter: adced4db-6d45-4af3-bfa5-b61e637b4e1bmaqindex
+    size: 355
+  59da74b8-4528-4afa-aafe-80c0d7d2b940.bfa: &id143
+    type: pass
+    value:
+      function: INPUT
+      parameter: 59da74b8-4528-4afa-aafe-80c0d7d2b940.bfa
+    size: 140833
+  d8941ab9-5324-4bff-b121-14e7a3363d81maq: &id144
+    type: pass
+    value:
+      function: INPUT
+      parameter: d8941ab9-5324-4bff-b121-14e7a3363d81maq
+    size: 513
+  28e253e3-7222-44a3-9fc4-9c1ca5e4ece6maqindex: &id145
+    type: pass
+    value:
+      function: INPUT
+      parameter: 28e253e3-7222-44a3-9fc4-9c1ca5e4ece6maqindex
+    size: 355
+  7346a750-641c-4e91-8fe7-09171b7b7adbmaq: &id146
+    type: pass
+    value:
+      function: INPUT
+      parameter: 7346a750-641c-4e91-8fe7-09171b7b7adbmaq
+    size: 513
+  9f9e93ec-a0e1-4dc7-a176-066668a769fcmaqindex: &id147
+    type: pass
+    value:
+      function: INPUT
+      parameter: 9f9e93ec-a0e1-4dc7-a176-066668a769fcmaqindex
+    size: 355
+  657f35f5-67a8-48b4-ba61-eac91b486bbfmaq: &id148
+    type: pass
+    value:
+      function: INPUT
+      parameter: 657f35f5-67a8-48b4-ba61-eac91b486bbfmaq
+    size: 513
+  e9a474ee-3387-402e-8e07-dcf815f5f772maqindex: &id149
+    type: pass
+    value:
+      function: INPUT
+      parameter: e9a474ee-3387-402e-8e07-dcf815f5f772maqindex
+    size: 355
+  5cf9ca72-af9c-4899-b81c-e20bf427ebbd.bfa: &id150
+    type: pass
+    value:
+      function: INPUT
+      parameter: 5cf9ca72-af9c-4899-b81c-e20bf427ebbd.bfa
+    size: 140833
+  0192bfad-98c2-4342-8e8f-d4e3539e70e0maq: &id151
+    type: pass
+    value:
+      function: INPUT
+      parameter: 0192bfad-98c2-4342-8e8f-d4e3539e70e0maq
+    size: 513
+  4a759308-f3f4-4f0a-8911-9fcf4774e4aamaqindex: &id152
+    type: pass
+    value:
+      function: INPUT
+      parameter: 4a759308-f3f4-4f0a-8911-9fcf4774e4aamaqindex
+    size: 355
+  8e31d5b7-daec-4ff2-bb4a-f7444b340744maq: &id153
+    type: pass
+    value:
+      function: INPUT
+      parameter: 8e31d5b7-daec-4ff2-bb4a-f7444b340744maq
+    size: 513
+  ee60b7c7-14af-43ac-9ac4-689c517723b0maqindex: &id154
+    type: pass
+    value:
+      function: INPUT
+      parameter: ee60b7c7-14af-43ac-9ac4-689c517723b0maqindex
+    size: 355
+  a2de9639-788b-40a3-adca-a3707e941c54maq: &id155
+    type: pass
+    value:
+      function: INPUT
+      parameter: a2de9639-788b-40a3-adca-a3707e941c54maq
+    size: 513
+  352f9c4d-4e71-47ef-a8f4-9a8bdf213f89maqindex: &id156
+    type: pass
+    value:
+      function: INPUT
+      parameter: 352f9c4d-4e71-47ef-a8f4-9a8bdf213f89maqindex
+    size: 355
+  2a3fcae7-2e7f-4122-aa34-aff7a6d9b76cmaq: &id157
+    type: pass
+    value:
+      function: INPUT
+      parameter: 2a3fcae7-2e7f-4122-aa34-aff7a6d9b76cmaq
+    size: 513
+  4fb2efcd-b8db-4848-9d53-92e39c1b5ef6maqindex: &id158
+    type: pass
+    value:
+      function: INPUT
+      parameter: 4fb2efcd-b8db-4848-9d53-92e39c1b5ef6maqindex
+    size: 355
+  22521a76-decb-4d3d-a877-559615f7a41c.bfa: &id159
+    type: pass
+    value:
+      function: INPUT
+      parameter: 22521a76-decb-4d3d-a877-559615f7a41c.bfa
+    size: 140833
+functions:
+- name: fastqsplit_00000001
+  source: fastqsplit_00000001
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    cefe523a-006b-4013-a2c0-e34017f1f918.sfq: *id001
+  output:
+    f0e99d77-166d-4bab-b411-ed13dcbd4c32.sfq:
+      type: normal
+      size: 398728
+    519d1b84-a113-4a35-b260-b7ddfe1523db.sfq:
+      type: normal
+      size: 49375
+    7aaab816-5ed8-49ba-acb3-67ceb3209828.sfq:
+      type: normal
+      size: 489554
+    1fa13452-d620-4b8a-a6b2-27c83e777f6c.sfq:
+      type: normal
+      size: 265553
+    0db914f7-3188-4114-b7a8-93f356a11a36.sfq:
+      type: normal
+      size: 235403
+  next:
+    type: pass
+    nodes:
+    - filtercontams_00000002
+    - filtercontams_00000006
+    - filtercontams_00000010
+    - filtercontams_00000014
+    - filtercontams_00000018
+- name: filtercontams_00000002
+  source: filtercontams_00000002
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    f0e99d77-166d-4bab-b411-ed13dcbd4c32.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: f0e99d77-166d-4bab-b411-ed13dcbd4c32.sfq
+      size: 398728
+  output:
+    d1e6d6dd-b03b-47c3-9c22-8fee331b0fe9.sfq:
+      type: normal
+      size: 332737
+  next:
+    type: pass
+    nodes:
+    - sol2sanger_00000003
+- name: sol2sanger_00000003
+  source: sol2sanger_00000003
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    d1e6d6dd-b03b-47c3-9c22-8fee331b0fe9.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: d1e6d6dd-b03b-47c3-9c22-8fee331b0fe9.sfq
+      size: 332737
+    e4343ba4-0ac7-4ddd-b696-94870d07f05emaq: *id002
+    6cdd89d2-23e3-4e48-afcd-6723727b8e8emaqindex: *id003
+  output:
+    eb1bd0e0-22d4-40a5-ac8f-9fdabe4057a4.fq:
+      type: normal
+      size: 141069
+  next:
+    type: pass
+    nodes:
+    - fast2bfq_00000004
+- name: fast2bfq_00000004
+  source: fast2bfq_00000004
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    eb1bd0e0-22d4-40a5-ac8f-9fdabe4057a4.fq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: eb1bd0e0-22d4-40a5-ac8f-9fdabe4057a4.fq
+      size: 141069
+    6d6000c0-a1ba-485f-8693-858107f1c227maq: *id004
+    298034f3-ca7b-48f7-a0a2-e0f118fa6c8emaqindex: *id005
+  output:
+    53995d25-e8df-4136-b19d-cab489ed30e8.bfq:
+      type: normal
+      size: 61411
+  next:
+    type: pass
+    nodes:
+    - map_00000005
+- name: map_00000005
+  source: map_00000005
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    53995d25-e8df-4136-b19d-cab489ed30e8.bfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 53995d25-e8df-4136-b19d-cab489ed30e8.bfq
+      size: 61411
+    b474cc73-cc1c-461b-aea2-ce38840e9a5fmaq: *id006
+    60c8d012-3a0c-48d7-95f4-f012af974c11maqindex: *id007
+    5892c30a-e7c0-40b2-869a-bac577ef8e47.bfa: *id008
+  output:
+    58a7376b-5a64-4f45-81e7-f068dfadb90f.map:
+      type: normal
+      size: 18994
+  next:
+    type: pass
+    nodes:
+    - mapmerge_00000022
+- name: filtercontams_00000006
+  source: filtercontams_00000006
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    519d1b84-a113-4a35-b260-b7ddfe1523db.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 519d1b84-a113-4a35-b260-b7ddfe1523db.sfq
+      size: 49375
+  output:
+    6c16ebda-2229-49f2-a456-b164584bf542.sfq:
+      type: normal
+      size: 40817
+  next:
+    type: pass
+    nodes:
+    - sol2sanger_00000007
+- name: sol2sanger_00000007
+  source: sol2sanger_00000007
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    6c16ebda-2229-49f2-a456-b164584bf542.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 6c16ebda-2229-49f2-a456-b164584bf542.sfq
+      size: 40817
+    61ed7e0b-0046-40ca-b168-7d31e8205b38maq: *id009
+    8a9490c7-e332-438c-8912-dbe2e02f3131maqindex: *id010
+  output:
+    bf1002b9-829d-48e0-9bdb-5aa06db06fb9.fq:
+      type: normal
+      size: 257118
+  next:
+    type: pass
+    nodes:
+    - fast2bfq_00000008
+- name: fast2bfq_00000008
+  source: fast2bfq_00000008
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    bf1002b9-829d-48e0-9bdb-5aa06db06fb9.fq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: bf1002b9-829d-48e0-9bdb-5aa06db06fb9.fq
+      size: 257118
+    9b8a5a40-79b1-4b8e-bc61-1a42819b3aa9maq: *id011
+    fe7d771e-db8e-4ded-9a81-7e5478d351a7maqindex: *id012
+  output:
+    4e36611c-6369-4e9c-bf8b-489389fb9b2a.bfq:
+      type: normal
+      size: 8339
+  next:
+    type: pass
+    nodes:
+    - map_00000009
+- name: map_00000009
+  source: map_00000009
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    4e36611c-6369-4e9c-bf8b-489389fb9b2a.bfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 4e36611c-6369-4e9c-bf8b-489389fb9b2a.bfq
+      size: 8339
+    7435aea5-96b8-461b-8417-88572fcf0130maq: *id013
+    dded1b03-ca3e-46fe-b2b3-7d852b2a290cmaqindex: *id014
+    1e29b762-84b2-4254-ba7a-e971f771dd0f.bfa: *id015
+  output:
+    4dc04e54-fdf3-4308-8a37-c5ecae4c4305.map:
+      type: normal
+      size: 37348
+  next:
+    type: pass
+    nodes:
+    - mapmerge_00000022
+- name: filtercontams_00000010
+  source: filtercontams_00000010
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    7aaab816-5ed8-49ba-acb3-67ceb3209828.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 7aaab816-5ed8-49ba-acb3-67ceb3209828.sfq
+      size: 489554
+  output:
+    7d838df5-b29f-43d3-a4c0-f7e6755bfef7.sfq:
+      type: normal
+      size: 82280
+  next:
+    type: pass
+    nodes:
+    - sol2sanger_00000011
+- name: sol2sanger_00000011
+  source: sol2sanger_00000011
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    7d838df5-b29f-43d3-a4c0-f7e6755bfef7.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 7d838df5-b29f-43d3-a4c0-f7e6755bfef7.sfq
+      size: 82280
+    92f4e36e-a618-4604-8ba3-c840d461cc85maq: *id016
+    9b1b43cf-8d57-4a0b-ac8f-e2ade36757dbmaqindex: *id017
+  output:
+    e2fbf48b-045d-400e-8573-063eb8691ef2.fq:
+      type: normal
+      size: 202062
+  next:
+    type: pass
+    nodes:
+    - fast2bfq_00000012
+- name: fast2bfq_00000012
+  source: fast2bfq_00000012
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    e2fbf48b-045d-400e-8573-063eb8691ef2.fq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: e2fbf48b-045d-400e-8573-063eb8691ef2.fq
+      size: 202062
+    cc38e039-ae88-4cc5-8956-558807220338maq: *id018
+    d892a0d9-158f-453e-9eff-3d65219057b4maqindex: *id019
+  output:
+    443947e6-c364-45ea-8223-2b064b598320.bfq:
+      type: normal
+      size: 8339
+  next:
+    type: pass
+    nodes:
+    - map_00000013
+- name: map_00000013
+  source: map_00000013
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    443947e6-c364-45ea-8223-2b064b598320.bfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 443947e6-c364-45ea-8223-2b064b598320.bfq
+      size: 8339
+    c6b3fb23-8b9b-4a37-a65f-e39f92ea5c17maq: *id020
+    b66218e0-efd1-48ad-b474-504061edcab8maqindex: *id021
+    457dd6e1-5958-498e-b743-665f147e7643.bfa: *id022
+  output:
+    0c9e9eb2-23ba-4e59-a99f-8734c89fe2f9.map:
+      type: normal
+      size: 7983
+  next:
+    type: pass
+    nodes:
+    - mapmerge_00000022
+- name: filtercontams_00000014
+  source: filtercontams_00000014
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    1fa13452-d620-4b8a-a6b2-27c83e777f6c.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 1fa13452-d620-4b8a-a6b2-27c83e777f6c.sfq
+      size: 265553
+  output:
+    8c133b27-b4e5-4873-916c-dcbb7874c128.sfq:
+      type: normal
+      size: 71328
+  next:
+    type: pass
+    nodes:
+    - sol2sanger_00000015
+- name: sol2sanger_00000015
+  source: sol2sanger_00000015
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    8c133b27-b4e5-4873-916c-dcbb7874c128.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 8c133b27-b4e5-4873-916c-dcbb7874c128.sfq
+      size: 71328
+    a141fefe-35f0-421c-baf3-5d733ebe7a94maq: *id023
+    d10fa21e-62f6-4469-817e-9141ae91e5d6maqindex: *id024
+  output:
+    a1cb7150-1ca9-47c2-894e-e52e6a4f8262.fq:
+      type: normal
+      size: 271701
+  next:
+    type: pass
+    nodes:
+    - fast2bfq_00000016
+- name: fast2bfq_00000016
+  source: fast2bfq_00000016
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    a1cb7150-1ca9-47c2-894e-e52e6a4f8262.fq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: a1cb7150-1ca9-47c2-894e-e52e6a4f8262.fq
+      size: 271701
+    688e671f-677f-4680-8dd8-02922c666edamaq: *id025
+    42944a0c-7f5b-4b59-be95-4f282950e40dmaqindex: *id026
+  output:
+    faa821f3-add9-4f21-93cd-c538d9f9a0f1.bfq:
+      type: normal
+      size: 34785
+  next:
+    type: pass
+    nodes:
+    - map_00000017
+- name: map_00000017
+  source: map_00000017
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    faa821f3-add9-4f21-93cd-c538d9f9a0f1.bfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: faa821f3-add9-4f21-93cd-c538d9f9a0f1.bfq
+      size: 34785
+    9c8e722a-0867-4a67-b349-3cf03af94dc6maq: *id027
+    84ff798e-331d-4092-9051-3094e60be4c4maqindex: *id028
+    e4a3ca9c-cf25-46e5-baa7-a37040b19f91.bfa: *id029
+  output:
+    11b8a3e7-09a7-474f-9e47-32b9e568b68e.map:
+      type: normal
+      size: 19002
+  next:
+    type: pass
+    nodes:
+    - mapmerge_00000022
+- name: filtercontams_00000018
+  source: filtercontams_00000018
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    0db914f7-3188-4114-b7a8-93f356a11a36.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 0db914f7-3188-4114-b7a8-93f356a11a36.sfq
+      size: 235403
+  output:
+    d31244f2-1946-44e4-851f-ae853ca80573.sfq:
+      type: normal
+      size: 320258
+  next:
+    type: pass
+    nodes:
+    - sol2sanger_00000019
+- name: sol2sanger_00000019
+  source: sol2sanger_00000019
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    d31244f2-1946-44e4-851f-ae853ca80573.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: d31244f2-1946-44e4-851f-ae853ca80573.sfq
+      size: 320258
+    36899e44-b54c-43f7-b9f6-146ac3e98bf2maq: *id030
+    ee540572-0be7-4a15-913f-e5ee636457camaqindex: *id031
+  output:
+    d753426a-36f1-42fc-a542-442a47903ac6.fq:
+      type: normal
+      size: 257122
+  next:
+    type: pass
+    nodes:
+    - fast2bfq_00000020
+- name: fast2bfq_00000020
+  source: fast2bfq_00000020
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    d753426a-36f1-42fc-a542-442a47903ac6.fq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: d753426a-36f1-42fc-a542-442a47903ac6.fq
+      size: 257122
+    dacb0892-d61b-459a-a620-83f5ead04237maq: *id032
+    dd0b2597-5cbd-445d-84e9-acffd5d75c97maqindex: *id033
+  output:
+    0532e655-664c-46b6-ab35-58a62ab8002c.bfq:
+      type: normal
+      size: 67418
+  next:
+    type: pass
+    nodes:
+    - map_00000021
+- name: map_00000021
+  source: map_00000021
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    0532e655-664c-46b6-ab35-58a62ab8002c.bfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 0532e655-664c-46b6-ab35-58a62ab8002c.bfq
+      size: 67418
+    4bcd725b-dc38-4484-95f7-1559c048c62fmaq: *id034
+    d1d8dc72-4a1b-4d92-aca8-22580b4cd7acmaqindex: *id035
+    2875c451-9b40-47ab-8eea-12223338fd85.bfa: *id036
+  output:
+    fd8ad945-cb24-495a-b981-5ceb66506fe5.map:
+      type: normal
+      size: 34980
+  next:
+    type: pass
+    nodes:
+    - mapmerge_00000022
+- name: mapmerge_00000022
+  source: mapmerge_00000022
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    58a7376b-5a64-4f45-81e7-f068dfadb90f.map:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 58a7376b-5a64-4f45-81e7-f068dfadb90f.map
+      size: 18994
+    4dc04e54-fdf3-4308-8a37-c5ecae4c4305.map:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 4dc04e54-fdf3-4308-8a37-c5ecae4c4305.map
+      size: 37348
+    0c9e9eb2-23ba-4e59-a99f-8734c89fe2f9.map:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 0c9e9eb2-23ba-4e59-a99f-8734c89fe2f9.map
+      size: 7983
+    11b8a3e7-09a7-474f-9e47-32b9e568b68e.map:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 11b8a3e7-09a7-474f-9e47-32b9e568b68e.map
+      size: 19002
+    fd8ad945-cb24-495a-b981-5ceb66506fe5.map:
+      type: pass
+      value:
+        function: INPUT
+        parameter: fd8ad945-cb24-495a-b981-5ceb66506fe5.map
+      size: 34980
+    e95fdb87-a20e-4bab-83f7-23fc9cafd19dmaq: *id037
+    bcbbdbb7-db63-4993-b8f2-7c579ef9651fmaqindex: *id038
+  output:
+    57b0a346-198c-4092-be8f-52718c35eb7a.map:
+      type: normal
+      size: 6140134
+  next:
+    type: pass
+    nodes:
+    - mapmerge_00000089
+- name: fastqsplit_00000023
+  source: fastqsplit_00000023
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    4d811aa8-4d92-482e-adaa-50c345654382.sfq: *id039
+  output:
+    c15fbbac-6bee-4494-becd-64ac53db83a3.sfq:
+      type: normal
+      size: 230701
+    35af3a3a-2047-46e3-ab05-a32424e24cd7.sfq:
+      type: normal
+      size: 274171
+    beff7013-c336-4c0f-b13b-3059f1b1c611.sfq:
+      type: normal
+      size: 265257
+    749d02c4-a5dd-4df1-9dd8-290243403219.sfq:
+      type: normal
+      size: 406039
+    2bb872d4-7f93-459d-953f-305c8d0d86ed.sfq:
+      type: normal
+      size: 415116
+  next:
+    type: pass
+    nodes:
+    - filtercontams_00000024
+    - filtercontams_00000028
+    - filtercontams_00000032
+    - filtercontams_00000036
+    - filtercontams_00000040
+- name: filtercontams_00000024
+  source: filtercontams_00000024
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    c15fbbac-6bee-4494-becd-64ac53db83a3.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: c15fbbac-6bee-4494-becd-64ac53db83a3.sfq
+      size: 230701
+  output:
+    6b91e267-e655-46e4-8dad-c5214d6395a0.sfq:
+      type: normal
+      size: 349407
+  next:
+    type: pass
+    nodes:
+    - sol2sanger_00000025
+- name: sol2sanger_00000025
+  source: sol2sanger_00000025
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    6b91e267-e655-46e4-8dad-c5214d6395a0.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 6b91e267-e655-46e4-8dad-c5214d6395a0.sfq
+      size: 349407
+    cf1d51d3-d604-49cf-b3cd-00eeb94afe62maq: *id040
+    b69ebf5d-7566-43f8-9037-4b1f712a80a6maqindex: *id041
+  output:
+    d08090bc-29ad-4159-bbe4-6994ab340ce6.fq:
+      type: normal
+      size: 236774
+  next:
+    type: pass
+    nodes:
+    - fast2bfq_00000026
+- name: fast2bfq_00000026
+  source: fast2bfq_00000026
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    d08090bc-29ad-4159-bbe4-6994ab340ce6.fq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: d08090bc-29ad-4159-bbe4-6994ab340ce6.fq
+      size: 236774
+    36ca78ad-59ef-481d-abdb-73c743f82d58maq: *id042
+    bdcdafc6-2368-483f-8302-0627a9794f61maqindex: *id043
+  output:
+    b2ca553c-f8c0-46cd-8f35-4f970f3af551.bfq:
+      type: normal
+      size: 26211
+  next:
+    type: pass
+    nodes:
+    - map_00000027
+- name: map_00000027
+  source: map_00000027
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    b2ca553c-f8c0-46cd-8f35-4f970f3af551.bfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: b2ca553c-f8c0-46cd-8f35-4f970f3af551.bfq
+      size: 26211
+    57dc4002-8d69-4665-9966-e5520298395amaq: *id044
+    e58f6416-f0e2-4baf-b26a-26e8bf0fbfb8maqindex: *id045
+    a6ae94d3-5381-4d4a-8b62-14ddeca05ee2.bfa: *id046
+  output:
+    4b73609f-10e7-4670-b841-9b36195ca962.map:
+      type: normal
+      size: 22555
+  next:
+    type: pass
+    nodes:
+    - mapmerge_00000044
+- name: filtercontams_00000028
+  source: filtercontams_00000028
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    35af3a3a-2047-46e3-ab05-a32424e24cd7.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 35af3a3a-2047-46e3-ab05-a32424e24cd7.sfq
+      size: 274171
+  output:
+    8465605e-a87c-4bd2-b69e-af80248a1651.sfq:
+      type: normal
+      size: 40817
+  next:
+    type: pass
+    nodes:
+    - sol2sanger_00000029
+- name: sol2sanger_00000029
+  source: sol2sanger_00000029
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    8465605e-a87c-4bd2-b69e-af80248a1651.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 8465605e-a87c-4bd2-b69e-af80248a1651.sfq
+      size: 40817
+    3956f0b9-44b5-4773-883f-5569d5b33bf9maq: *id047
+    b27f6ed1-5a48-4a91-ad2d-93f02a49c994maqindex: *id048
+  output:
+    773ceaa4-6d1e-4fcb-9c88-f8a96a0dd2fc.fq:
+      type: normal
+      size: 297341
+  next:
+    type: pass
+    nodes:
+    - fast2bfq_00000030
+- name: fast2bfq_00000030
+  source: fast2bfq_00000030
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    773ceaa4-6d1e-4fcb-9c88-f8a96a0dd2fc.fq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 773ceaa4-6d1e-4fcb-9c88-f8a96a0dd2fc.fq
+      size: 297341
+    deb852c9-6c18-4eca-84f0-9be995cafb6amaq: *id049
+    5907d6f3-9ec2-4505-8c1f-1c7d0ab30bedmaqindex: *id050
+  output:
+    6d938ac7-09bc-4715-b1d1-306e1f4ed757.bfq:
+      type: normal
+      size: 62291
+  next:
+    type: pass
+    nodes:
+    - map_00000031
+- name: map_00000031
+  source: map_00000031
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    6d938ac7-09bc-4715-b1d1-306e1f4ed757.bfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 6d938ac7-09bc-4715-b1d1-306e1f4ed757.bfq
+      size: 62291
+    7fc1d5fd-9168-4304-aa8f-e2fb10fa3a6amaq: *id051
+    b6591bb8-ac2d-4bb6-9f1f-800fc84005bamaqindex: *id052
+    e669bb90-57c0-484e-ac8f-2cd5824794df.bfa: *id053
+  output:
+    90a20371-d6a7-4eaa-b696-c10004002321.map:
+      type: normal
+      size: 30716
+  next:
+    type: pass
+    nodes:
+    - mapmerge_00000044
+- name: filtercontams_00000032
+  source: filtercontams_00000032
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    beff7013-c336-4c0f-b13b-3059f1b1c611.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: beff7013-c336-4c0f-b13b-3059f1b1c611.sfq
+      size: 265257
+  output:
+    1183ceed-4091-49e3-a45d-35228beae0c4.sfq:
+      type: normal
+      size: 154077
+  next:
+    type: pass
+    nodes:
+    - sol2sanger_00000033
+- name: sol2sanger_00000033
+  source: sol2sanger_00000033
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    1183ceed-4091-49e3-a45d-35228beae0c4.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 1183ceed-4091-49e3-a45d-35228beae0c4.sfq
+      size: 154077
+    844c9e3f-5ed5-4b50-83c4-12c181881957maq: *id054
+    33daa54b-51d6-470f-839c-e6ae65382f93maqindex: *id055
+  output:
+    889c4125-9f51-423f-86f0-9b4a544d2610.fq:
+      type: normal
+      size: 118472
+  next:
+    type: pass
+    nodes:
+    - fast2bfq_00000034
+- name: fast2bfq_00000034
+  source: fast2bfq_00000034
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    889c4125-9f51-423f-86f0-9b4a544d2610.fq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 889c4125-9f51-423f-86f0-9b4a544d2610.fq
+      size: 118472
+    9a9d4602-50ab-479a-8982-f5918125289amaq: *id056
+    c5509206-ab46-4f70-97a4-cf923bfad76dmaqindex: *id057
+  output:
+    0fd1ec4b-2091-46f5-8dc8-3a3f9b26e1aa.bfq:
+      type: normal
+      size: 24164
+  next:
+    type: pass
+    nodes:
+    - map_00000035
+- name: map_00000035
+  source: map_00000035
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    0fd1ec4b-2091-46f5-8dc8-3a3f9b26e1aa.bfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 0fd1ec4b-2091-46f5-8dc8-3a3f9b26e1aa.bfq
+      size: 24164
+    706da548-1587-4a4b-9689-3ed6b5f0fca1maq: *id058
+    7d8753ed-4df0-4414-870e-9b40962cf890maqindex: *id059
+    47d5ba11-4d4a-4f0b-987f-1a3446e18fae.bfa: *id060
+  output:
+    63f8a8ff-904e-4006-abbe-33c2feab9469.map:
+      type: normal
+      size: 38251
+  next:
+    type: pass
+    nodes:
+    - mapmerge_00000044
+- name: filtercontams_00000036
+  source: filtercontams_00000036
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    749d02c4-a5dd-4df1-9dd8-290243403219.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 749d02c4-a5dd-4df1-9dd8-290243403219.sfq
+      size: 406039
+  output:
+    99438641-4985-475c-aa86-a172ab1a24f1.sfq:
+      type: normal
+      size: 119824
+  next:
+    type: pass
+    nodes:
+    - sol2sanger_00000037
+- name: sol2sanger_00000037
+  source: sol2sanger_00000037
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    99438641-4985-475c-aa86-a172ab1a24f1.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 99438641-4985-475c-aa86-a172ab1a24f1.sfq
+      size: 119824
+    d8978be7-c6db-4462-aeae-04b9a722db32maq: *id061
+    735f891e-d807-4f75-838e-668417d3641amaqindex: *id062
+  output:
+    be6e8df7-929f-4562-9a8b-75ec1ba54465.fq:
+      type: normal
+      size: 239718
+  next:
+    type: pass
+    nodes:
+    - fast2bfq_00000038
+- name: fast2bfq_00000038
+  source: fast2bfq_00000038
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    be6e8df7-929f-4562-9a8b-75ec1ba54465.fq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: be6e8df7-929f-4562-9a8b-75ec1ba54465.fq
+      size: 239718
+    ff8ba8fe-783b-47f9-9ec1-54a702a38139maq: *id063
+    812b87ef-d5d3-43b1-917e-b1e21b5060f4maqindex: *id064
+  output:
+    bb2230aa-cacd-4c4d-989e-703d28dc9abd.bfq:
+      type: normal
+      size: 8339
+  next:
+    type: pass
+    nodes:
+    - map_00000039
+- name: map_00000039
+  source: map_00000039
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    bb2230aa-cacd-4c4d-989e-703d28dc9abd.bfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: bb2230aa-cacd-4c4d-989e-703d28dc9abd.bfq
+      size: 8339
+    615277c3-ea6d-4bf0-917c-2e616e66675cmaq: *id065
+    dadde530-e377-4e48-8ec7-b0fc01bb8509maqindex: *id066
+    2fa28139-5186-4d51-b864-50f800b32082.bfa: *id067
+  output:
+    ef6257b6-9a64-4341-9432-8d96589f00a3.map:
+      type: normal
+      size: 31469
+  next:
+    type: pass
+    nodes:
+    - mapmerge_00000044
+- name: filtercontams_00000040
+  source: filtercontams_00000040
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    2bb872d4-7f93-459d-953f-305c8d0d86ed.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 2bb872d4-7f93-459d-953f-305c8d0d86ed.sfq
+      size: 415116
+  output:
+    66b9cde1-c689-4b81-bb51-e1e1569680f8.sfq:
+      type: normal
+      size: 109906
+  next:
+    type: pass
+    nodes:
+    - sol2sanger_00000041
+- name: sol2sanger_00000041
+  source: sol2sanger_00000041
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    66b9cde1-c689-4b81-bb51-e1e1569680f8.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 66b9cde1-c689-4b81-bb51-e1e1569680f8.sfq
+      size: 109906
+    2f9ee25d-81b0-4bbb-9f80-aafb9734096dmaq: *id068
+    22731c69-c34f-49ce-92d1-24b48aac0ef3maqindex: *id069
+  output:
+    d19bb3f5-87ce-4460-9881-8c5a86e44316.fq:
+      type: normal
+      size: 207755
+  next:
+    type: pass
+    nodes:
+    - fast2bfq_00000042
+- name: fast2bfq_00000042
+  source: fast2bfq_00000042
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    d19bb3f5-87ce-4460-9881-8c5a86e44316.fq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: d19bb3f5-87ce-4460-9881-8c5a86e44316.fq
+      size: 207755
+    1b54d2a4-2391-4ba1-831e-32be751601ddmaq: *id070
+    62844048-7316-4655-b933-cd9ab2a0aa3dmaqindex: *id071
+  output:
+    9a4775ba-9735-4886-9628-93075f83db85.bfq:
+      type: normal
+      size: 10135
+  next:
+    type: pass
+    nodes:
+    - map_00000043
+- name: map_00000043
+  source: map_00000043
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    9a4775ba-9735-4886-9628-93075f83db85.bfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 9a4775ba-9735-4886-9628-93075f83db85.bfq
+      size: 10135
+    f899f129-f123-4c7f-a0ae-e935009e6093maq: *id072
+    5ebf9146-b8aa-4df1-823a-e9bc30dc42a4maqindex: *id073
+    88029333-1485-4306-899e-741a12fa4c04.bfa: *id074
+  output:
+    0634256b-403a-4bf0-b393-8e7b67c2ff6b.map:
+      type: normal
+      size: 26916
+  next:
+    type: pass
+    nodes:
+    - mapmerge_00000044
+- name: mapmerge_00000044
+  source: mapmerge_00000044
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    4b73609f-10e7-4670-b841-9b36195ca962.map:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 4b73609f-10e7-4670-b841-9b36195ca962.map
+      size: 22555
+    90a20371-d6a7-4eaa-b696-c10004002321.map:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 90a20371-d6a7-4eaa-b696-c10004002321.map
+      size: 30716
+    63f8a8ff-904e-4006-abbe-33c2feab9469.map:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 63f8a8ff-904e-4006-abbe-33c2feab9469.map
+      size: 38251
+    ef6257b6-9a64-4341-9432-8d96589f00a3.map:
+      type: pass
+      value:
+        function: INPUT
+        parameter: ef6257b6-9a64-4341-9432-8d96589f00a3.map
+      size: 31469
+    0634256b-403a-4bf0-b393-8e7b67c2ff6b.map:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 0634256b-403a-4bf0-b393-8e7b67c2ff6b.map
+      size: 26916
+    249fb2b3-cffb-478a-98b2-249cfd6f1164maq: *id075
+    afcbcb3e-6477-4fd6-bb61-42919cb05f96maqindex: *id076
+  output:
+    4c9682d4-1351-4cf1-8601-d7a308e425df.map:
+      type: normal
+      size: 6093401
+  next:
+    type: pass
+    nodes:
+    - mapmerge_00000089
+- name: fastqsplit_00000045
+  source: fastqsplit_00000045
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    a0b82dce-5c4b-4c31-8d19-9cf9c388202c.sfq: *id077
+  output:
+    11f6643d-67f1-4d29-bcaa-e9d4c160db97.sfq:
+      type: normal
+      size: 386359
+    7104b152-ac8a-4283-92eb-264d6a8d4a21.sfq:
+      type: normal
+      size: 472611
+    45426297-77e9-40f4-9bdb-9935603dd6c0.sfq:
+      type: normal
+      size: 316236
+    56ef5ec3-b1e0-4b42-a2c6-dc4ffa3bcfab.sfq:
+      type: normal
+      size: 170767
+    4023d95b-806f-4619-beb5-52a79516f196.sfq:
+      type: normal
+      size: 46162
+  next:
+    type: pass
+    nodes:
+    - filtercontams_00000046
+    - filtercontams_00000050
+    - filtercontams_00000054
+    - filtercontams_00000058
+    - filtercontams_00000062
+- name: filtercontams_00000046
+  source: filtercontams_00000046
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    11f6643d-67f1-4d29-bcaa-e9d4c160db97.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 11f6643d-67f1-4d29-bcaa-e9d4c160db97.sfq
+      size: 386359
+  output:
+    0899742a-43f1-4d86-86f0-82c52cc9b5a6.sfq:
+      type: normal
+      size: 54216
+  next:
+    type: pass
+    nodes:
+    - sol2sanger_00000047
+- name: sol2sanger_00000047
+  source: sol2sanger_00000047
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    0899742a-43f1-4d86-86f0-82c52cc9b5a6.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 0899742a-43f1-4d86-86f0-82c52cc9b5a6.sfq
+      size: 54216
+    31c8e1d1-eb6a-48f0-a154-0d025f688d01maq: *id078
+    05aad692-54b2-42af-a9bf-ae45b8a87bcemaqindex: *id079
+  output:
+    5bf0ca3f-5f79-498b-83b9-bd119802c067.fq:
+      type: normal
+      size: 105965
+  next:
+    type: pass
+    nodes:
+    - fast2bfq_00000048
+- name: fast2bfq_00000048
+  source: fast2bfq_00000048
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    5bf0ca3f-5f79-498b-83b9-bd119802c067.fq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 5bf0ca3f-5f79-498b-83b9-bd119802c067.fq
+      size: 105965
+    71303075-30b8-405f-9c86-d9e7eb4e1343maq: *id080
+    b42cdfcb-5c8e-4e52-b4b3-acbdd8855eccmaqindex: *id081
+  output:
+    b1029678-56e3-4e5a-a4c4-6b7aaba2e91f.bfq:
+      type: normal
+      size: 8339
+  next:
+    type: pass
+    nodes:
+    - map_00000049
+- name: map_00000049
+  source: map_00000049
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    b1029678-56e3-4e5a-a4c4-6b7aaba2e91f.bfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: b1029678-56e3-4e5a-a4c4-6b7aaba2e91f.bfq
+      size: 8339
+    0f8d9f35-42e5-4f61-990a-e4e1877b096emaq: *id082
+    9813514c-be65-4fe3-bade-46d68f73d3cfmaqindex: *id083
+    5b14d1d5-fdc0-4ef6-94fa-56b8ac24d8bb.bfa: *id084
+  output:
+    e752c0c9-8da7-4e3e-bd23-c6b186f67c68.map:
+      type: normal
+      size: 21903
+  next:
+    type: pass
+    nodes:
+    - mapmerge_00000066
+- name: filtercontams_00000050
+  source: filtercontams_00000050
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    7104b152-ac8a-4283-92eb-264d6a8d4a21.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 7104b152-ac8a-4283-92eb-264d6a8d4a21.sfq
+      size: 472611
+  output:
+    95425c91-d6d6-4917-a02d-5156a42a0b58.sfq:
+      type: normal
+      size: 208619
+  next:
+    type: pass
+    nodes:
+    - sol2sanger_00000051
+- name: sol2sanger_00000051
+  source: sol2sanger_00000051
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    95425c91-d6d6-4917-a02d-5156a42a0b58.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 95425c91-d6d6-4917-a02d-5156a42a0b58.sfq
+      size: 208619
+    aae4abef-9d20-40d7-a089-ab232da70590maq: *id085
+    159605a2-4c47-464b-a1e1-c9abaa2b7fa0maqindex: *id086
+  output:
+    95b44ccc-b730-48f0-bb5f-6d656f48abaf.fq:
+      type: normal
+      size: 208708
+  next:
+    type: pass
+    nodes:
+    - fast2bfq_00000052
+- name: fast2bfq_00000052
+  source: fast2bfq_00000052
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    95b44ccc-b730-48f0-bb5f-6d656f48abaf.fq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 95b44ccc-b730-48f0-bb5f-6d656f48abaf.fq
+      size: 208708
+    7a39c851-dda9-484d-84c4-ccb74f117998maq: *id087
+    16dfc750-553d-4fc9-9aee-e9fe38b48dffmaqindex: *id088
+  output:
+    9cc1ebd7-3349-4dec-9eac-d92e0ceccf3d.bfq:
+      type: normal
+      size: 8339
+  next:
+    type: pass
+    nodes:
+    - map_00000053
+- name: map_00000053
+  source: map_00000053
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    9cc1ebd7-3349-4dec-9eac-d92e0ceccf3d.bfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 9cc1ebd7-3349-4dec-9eac-d92e0ceccf3d.bfq
+      size: 8339
+    73b3395a-7b6c-49c6-863e-f512cb9037f6maq: *id089
+    058e9305-ab52-404c-8735-cb400110aafdmaqindex: *id090
+    1e5030fd-eff9-4016-b9ab-bbd29524c208.bfa: *id091
+  output:
+    1de63220-b1a7-402b-91de-1368e040999e.map:
+      type: normal
+      size: 17145
+  next:
+    type: pass
+    nodes:
+    - mapmerge_00000066
+- name: filtercontams_00000054
+  source: filtercontams_00000054
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    45426297-77e9-40f4-9bdb-9935603dd6c0.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 45426297-77e9-40f4-9bdb-9935603dd6c0.sfq
+      size: 316236
+  output:
+    71fad06d-7d60-4291-be53-c911e6e64bf5.sfq:
+      type: normal
+      size: 40817
+  next:
+    type: pass
+    nodes:
+    - sol2sanger_00000055
+- name: sol2sanger_00000055
+  source: sol2sanger_00000055
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    71fad06d-7d60-4291-be53-c911e6e64bf5.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 71fad06d-7d60-4291-be53-c911e6e64bf5.sfq
+      size: 40817
+    ff49a6d0-76ac-47c0-b034-22ce7d4bd823maq: *id092
+    f52d3b85-0903-4334-90dc-fbe241a417b2maqindex: *id093
+  output:
+    f03e3464-0fd2-488f-b352-0b9cd5ea83d0.fq:
+      type: normal
+      size: 132204
+  next:
+    type: pass
+    nodes:
+    - fast2bfq_00000056
+- name: fast2bfq_00000056
+  source: fast2bfq_00000056
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    f03e3464-0fd2-488f-b352-0b9cd5ea83d0.fq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: f03e3464-0fd2-488f-b352-0b9cd5ea83d0.fq
+      size: 132204
+    d00fa764-1984-43db-a5ed-80401d17899cmaq: *id094
+    594faa19-3041-46c3-9963-80553e4a41c1maqindex: *id095
+  output:
+    910a7f60-bfae-4327-be62-18fd8603e49a.bfq:
+      type: normal
+      size: 8339
+  next:
+    type: pass
+    nodes:
+    - map_00000057
+- name: map_00000057
+  source: map_00000057
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    910a7f60-bfae-4327-be62-18fd8603e49a.bfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 910a7f60-bfae-4327-be62-18fd8603e49a.bfq
+      size: 8339
+    fa2c9efa-5a5a-4b78-9b51-15e32268dca5maq: *id096
+    43c684e6-3cad-46fd-80b7-d39af8e77885maqindex: *id097
+    4ef6b8c6-9c59-422b-be49-43bb009b38f8.bfa: *id098
+  output:
+    d2dfd92b-f17b-4c9f-a817-4f17e53bdb63.map:
+      type: normal
+      size: 28438
+  next:
+    type: pass
+    nodes:
+    - mapmerge_00000066
+- name: filtercontams_00000058
+  source: filtercontams_00000058
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    56ef5ec3-b1e0-4b42-a2c6-dc4ffa3bcfab.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 56ef5ec3-b1e0-4b42-a2c6-dc4ffa3bcfab.sfq
+      size: 170767
+  output:
+    ea8f3f85-f5a2-4a01-8a78-111954221561.sfq:
+      type: normal
+      size: 228815
+  next:
+    type: pass
+    nodes:
+    - sol2sanger_00000059
+- name: sol2sanger_00000059
+  source: sol2sanger_00000059
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    ea8f3f85-f5a2-4a01-8a78-111954221561.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: ea8f3f85-f5a2-4a01-8a78-111954221561.sfq
+      size: 228815
+    a768b94a-50db-475c-b06c-8cddec86e8demaq: *id099
+    d319bcd9-2c1f-4834-af44-f279359c91a3maqindex: *id100
+  output:
+    db0f2582-e467-449d-b1ca-1741c128f1d6.fq:
+      type: normal
+      size: 30223
+  next:
+    type: pass
+    nodes:
+    - fast2bfq_00000060
+- name: fast2bfq_00000060
+  source: fast2bfq_00000060
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    db0f2582-e467-449d-b1ca-1741c128f1d6.fq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: db0f2582-e467-449d-b1ca-1741c128f1d6.fq
+      size: 30223
+    6d3c5989-e730-4a77-9107-a36da4b0bfd9maq: *id101
+    daca9cf9-7385-41b0-b913-09aad88b10cdmaqindex: *id102
+  output:
+    1bb7a701-a9c0-41b3-8181-7900f20c509c.bfq:
+      type: normal
+      size: 17180
+  next:
+    type: pass
+    nodes:
+    - map_00000061
+- name: map_00000061
+  source: map_00000061
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    1bb7a701-a9c0-41b3-8181-7900f20c509c.bfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 1bb7a701-a9c0-41b3-8181-7900f20c509c.bfq
+      size: 17180
+    3f886537-3ca8-4bdf-bd3a-b809ebefa8bamaq: *id103
+    45044e0c-1231-402b-b2e2-98c648b5f6a7maqindex: *id104
+    ee1f7292-1de0-4d7c-81bc-ed7ba646d0c6.bfa: *id105
+  output:
+    ae105ebe-ba3a-4023-b5a5-ab98da4462df.map:
+      type: normal
+      size: 20384
+  next:
+    type: pass
+    nodes:
+    - mapmerge_00000066
+- name: filtercontams_00000062
+  source: filtercontams_00000062
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    4023d95b-806f-4619-beb5-52a79516f196.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 4023d95b-806f-4619-beb5-52a79516f196.sfq
+      size: 46162
+  output:
+    57096268-cc6c-465f-a128-0eb4456e67b9.sfq:
+      type: normal
+      size: 40817
+  next:
+    type: pass
+    nodes:
+    - sol2sanger_00000063
+- name: sol2sanger_00000063
+  source: sol2sanger_00000063
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    57096268-cc6c-465f-a128-0eb4456e67b9.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 57096268-cc6c-465f-a128-0eb4456e67b9.sfq
+      size: 40817
+    a431415b-7b02-4685-b274-6aea488b5beamaq: *id106
+    2c0d4c8a-c961-44e6-9e2d-f8752e4aec97maqindex: *id107
+  output:
+    dd4976e0-0be8-4cce-9ee6-ddab7ef8cbc9.fq:
+      type: normal
+      size: 161485
+  next:
+    type: pass
+    nodes:
+    - fast2bfq_00000064
+- name: fast2bfq_00000064
+  source: fast2bfq_00000064
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    dd4976e0-0be8-4cce-9ee6-ddab7ef8cbc9.fq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: dd4976e0-0be8-4cce-9ee6-ddab7ef8cbc9.fq
+      size: 161485
+    03757f4f-ccbd-45dd-8fbe-9492459a1592maq: *id108
+    413196d1-2bca-44a5-81aa-1bd8803ed124maqindex: *id109
+  output:
+    ef0d98b3-14d9-47d9-8b54-f03b18ad7087.bfq:
+      type: normal
+      size: 18064
+  next:
+    type: pass
+    nodes:
+    - map_00000065
+- name: map_00000065
+  source: map_00000065
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    ef0d98b3-14d9-47d9-8b54-f03b18ad7087.bfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: ef0d98b3-14d9-47d9-8b54-f03b18ad7087.bfq
+      size: 18064
+    14cf39f2-2e22-4dec-8634-6727311e5a93maq: *id110
+    96aff3f2-642d-4259-b725-61a2e20cc91cmaqindex: *id111
+    5deb64bc-342b-4f82-a0b9-4d8360689b5d.bfa: *id112
+  output:
+    0b00b630-4695-4bae-a4d9-ddd412617e47.map:
+      type: normal
+      size: 24990
+  next:
+    type: pass
+    nodes:
+    - mapmerge_00000066
+- name: mapmerge_00000066
+  source: mapmerge_00000066
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    e752c0c9-8da7-4e3e-bd23-c6b186f67c68.map:
+      type: pass
+      value:
+        function: INPUT
+        parameter: e752c0c9-8da7-4e3e-bd23-c6b186f67c68.map
+      size: 21903
+    1de63220-b1a7-402b-91de-1368e040999e.map:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 1de63220-b1a7-402b-91de-1368e040999e.map
+      size: 17145
+    d2dfd92b-f17b-4c9f-a817-4f17e53bdb63.map:
+      type: pass
+      value:
+        function: INPUT
+        parameter: d2dfd92b-f17b-4c9f-a817-4f17e53bdb63.map
+      size: 28438
+    ae105ebe-ba3a-4023-b5a5-ab98da4462df.map:
+      type: pass
+      value:
+        function: INPUT
+        parameter: ae105ebe-ba3a-4023-b5a5-ab98da4462df.map
+      size: 20384
+    0b00b630-4695-4bae-a4d9-ddd412617e47.map:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 0b00b630-4695-4bae-a4d9-ddd412617e47.map
+      size: 24990
+    b9137cc8-bd63-4865-b7aa-7ce13a82155emaq: *id113
+    1c7042f9-9a49-43c4-bb42-d3179fff6b16maqindex: *id114
+  output:
+    c9d44aa3-221d-4eaf-a43f-6fb8f4d5c7b0.map:
+      type: normal
+      size: 6044780
+  next:
+    type: pass
+    nodes:
+    - mapmerge_00000089
+- name: fastqsplit_00000067
+  source: fastqsplit_00000067
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    60eced2e-1fee-4ef2-b246-cecb0d85154a.sfq: *id115
+  output:
+    8984ae73-9629-49ab-b521-51a26e5d70f3.sfq:
+      type: normal
+      size: 309281
+    d0ed6d71-1697-4be9-97ef-9c1d210d1cb2.sfq:
+      type: normal
+      size: 175159
+    c4dd081d-2582-465f-bb47-8e75e4bf1bfc.sfq:
+      type: normal
+      size: 176001
+    dda402fd-1ae3-4f11-b81f-1a4ada65cdd8.sfq:
+      type: normal
+      size: 326461
+    cbe8d9d7-bf1e-4e6d-8c79-3f0814931999.sfq:
+      type: normal
+      size: 391816
+  next:
+    type: pass
+    nodes:
+    - filtercontams_00000068
+    - filtercontams_00000072
+    - filtercontams_00000076
+    - filtercontams_00000080
+    - filtercontams_00000084
+- name: filtercontams_00000068
+  source: filtercontams_00000068
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    8984ae73-9629-49ab-b521-51a26e5d70f3.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 8984ae73-9629-49ab-b521-51a26e5d70f3.sfq
+      size: 309281
+  output:
+    9a2baa17-d67b-4c44-9071-d342f20edadc.sfq:
+      type: normal
+      size: 220414
+  next:
+    type: pass
+    nodes:
+    - sol2sanger_00000069
+- name: sol2sanger_00000069
+  source: sol2sanger_00000069
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    9a2baa17-d67b-4c44-9071-d342f20edadc.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 9a2baa17-d67b-4c44-9071-d342f20edadc.sfq
+      size: 220414
+    f7649be7-1e16-46f7-bdb0-25ae39b32645maq: *id116
+    fde48ce1-d5ca-4c19-aa6f-271c47cc32bfmaqindex: *id117
+  output:
+    7a27a9e7-5daf-42ee-b8c7-e030758a6708.fq:
+      type: normal
+      size: 174096
+  next:
+    type: pass
+    nodes:
+    - fast2bfq_00000070
+- name: fast2bfq_00000070
+  source: fast2bfq_00000070
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    7a27a9e7-5daf-42ee-b8c7-e030758a6708.fq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 7a27a9e7-5daf-42ee-b8c7-e030758a6708.fq
+      size: 174096
+    c62cfc91-a732-4dd2-9abb-dc0f1224220fmaq: *id118
+    fd23b844-da27-49cf-89a5-da4130a3edb9maqindex: *id119
+  output:
+    99addefd-ed81-4a23-abcf-7c0359971cd4.bfq:
+      type: normal
+      size: 66923
+  next:
+    type: pass
+    nodes:
+    - map_00000071
+- name: map_00000071
+  source: map_00000071
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    99addefd-ed81-4a23-abcf-7c0359971cd4.bfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 99addefd-ed81-4a23-abcf-7c0359971cd4.bfq
+      size: 66923
+    22eb233f-c32e-4d7e-b5a7-7091fc8355c3maq: *id120
+    b358dcb8-dd55-4cc0-af8e-fb37101a95e1maqindex: *id121
+    b3484f74-0edf-4f3f-b1e0-9611fa5d19bf.bfa: *id122
+  output:
+    f2221a72-fe10-4bae-a053-905f7ebb72da.map:
+      type: normal
+      size: 40902
+  next:
+    type: pass
+    nodes:
+    - mapmerge_00000088
+- name: filtercontams_00000072
+  source: filtercontams_00000072
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    d0ed6d71-1697-4be9-97ef-9c1d210d1cb2.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: d0ed6d71-1697-4be9-97ef-9c1d210d1cb2.sfq
+      size: 175159
+  output:
+    bb588757-918b-4b58-b65e-a1326471ac8e.sfq:
+      type: normal
+      size: 208478
+  next:
+    type: pass
+    nodes:
+    - sol2sanger_00000073
+- name: sol2sanger_00000073
+  source: sol2sanger_00000073
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    bb588757-918b-4b58-b65e-a1326471ac8e.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: bb588757-918b-4b58-b65e-a1326471ac8e.sfq
+      size: 208478
+    1cf4ee80-bab6-486a-96ad-3b001c37da6cmaq: *id123
+    a0475d4a-6569-4536-b422-704406a0c960maqindex: *id124
+  output:
+    68ca12c7-bc3c-47ce-8f61-ed64b0500cc8.fq:
+      type: normal
+      size: 161033
+  next:
+    type: pass
+    nodes:
+    - fast2bfq_00000074
+- name: fast2bfq_00000074
+  source: fast2bfq_00000074
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    68ca12c7-bc3c-47ce-8f61-ed64b0500cc8.fq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 68ca12c7-bc3c-47ce-8f61-ed64b0500cc8.fq
+      size: 161033
+    8cbf7a88-326e-46ea-83be-de0fd19ba85amaq: *id125
+    3e3524ba-de10-4a48-8de0-bcce59190608maqindex: *id126
+  output:
+    27b8dcdf-dd3f-4e19-bf4a-d5d98406369b.bfq:
+      type: normal
+      size: 8339
+  next:
+    type: pass
+    nodes:
+    - map_00000075
+- name: map_00000075
+  source: map_00000075
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    27b8dcdf-dd3f-4e19-bf4a-d5d98406369b.bfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 27b8dcdf-dd3f-4e19-bf4a-d5d98406369b.bfq
+      size: 8339
+    45348023-6f38-4c38-a291-4f68d4fcee24maq: *id127
+    089e5bce-0b43-4270-bb3b-45d350521713maqindex: *id128
+    7f028196-b92f-4ae4-bbc7-d842ec4dba6f.bfa: *id129
+  output:
+    24588287-943f-461f-9a07-80eeb47bc477.map:
+      type: normal
+      size: 31396
+  next:
+    type: pass
+    nodes:
+    - mapmerge_00000088
+- name: filtercontams_00000076
+  source: filtercontams_00000076
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    c4dd081d-2582-465f-bb47-8e75e4bf1bfc.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: c4dd081d-2582-465f-bb47-8e75e4bf1bfc.sfq
+      size: 176001
+  output:
+    26af0209-bd4c-4bfa-9f96-04f03ae7a387.sfq:
+      type: normal
+      size: 174491
+  next:
+    type: pass
+    nodes:
+    - sol2sanger_00000077
+- name: sol2sanger_00000077
+  source: sol2sanger_00000077
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    26af0209-bd4c-4bfa-9f96-04f03ae7a387.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 26af0209-bd4c-4bfa-9f96-04f03ae7a387.sfq
+      size: 174491
+    db1ed812-f401-4e12-b412-95d7af51424emaq: *id130
+    80c307a7-fd7b-410f-bb9f-c89f63df005cmaqindex: *id131
+  output:
+    92280d6b-37d0-4c3c-862e-ba11c4a27551.fq:
+      type: normal
+      size: 302850
+  next:
+    type: pass
+    nodes:
+    - fast2bfq_00000078
+- name: fast2bfq_00000078
+  source: fast2bfq_00000078
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    92280d6b-37d0-4c3c-862e-ba11c4a27551.fq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 92280d6b-37d0-4c3c-862e-ba11c4a27551.fq
+      size: 302850
+    58595f0a-90fc-4526-85d1-152a415e9a90maq: *id132
+    de852237-3428-4dd5-92ac-bb69246d73bbmaqindex: *id133
+  output:
+    e0d9c794-5c77-4bb2-85e3-437910bac1a5.bfq:
+      type: normal
+      size: 24819
+  next:
+    type: pass
+    nodes:
+    - map_00000079
+- name: map_00000079
+  source: map_00000079
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    e0d9c794-5c77-4bb2-85e3-437910bac1a5.bfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: e0d9c794-5c77-4bb2-85e3-437910bac1a5.bfq
+      size: 24819
+    494a2245-e9c2-4155-89f2-2ca6ca5d5af3maq: *id134
+    62b32487-de79-47fd-b36e-3e1bf024f779maqindex: *id135
+    afe21cbd-74a8-4965-8357-06c60354d99e.bfa: *id136
+  output:
+    4c027b04-2afb-48b3-8531-a918b005701c.map:
+      type: normal
+      size: 30650
+  next:
+    type: pass
+    nodes:
+    - mapmerge_00000088
+- name: filtercontams_00000080
+  source: filtercontams_00000080
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    dda402fd-1ae3-4f11-b81f-1a4ada65cdd8.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: dda402fd-1ae3-4f11-b81f-1a4ada65cdd8.sfq
+      size: 326461
+  output:
+    ecec56ae-d07c-48c2-8b7f-81d97a13594f.sfq:
+      type: normal
+      size: 58223
+  next:
+    type: pass
+    nodes:
+    - sol2sanger_00000081
+- name: sol2sanger_00000081
+  source: sol2sanger_00000081
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    ecec56ae-d07c-48c2-8b7f-81d97a13594f.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: ecec56ae-d07c-48c2-8b7f-81d97a13594f.sfq
+      size: 58223
+    8be35fdf-54ed-4c5c-ab21-0e05178fde11maq: *id137
+    aeba1dce-cea3-42d6-bf33-17f7854ca8bfmaqindex: *id138
+  output:
+    0e5de756-5489-4d90-9556-821acf06d3e5.fq:
+      type: normal
+      size: 66265
+  next:
+    type: pass
+    nodes:
+    - fast2bfq_00000082
+- name: fast2bfq_00000082
+  source: fast2bfq_00000082
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    0e5de756-5489-4d90-9556-821acf06d3e5.fq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 0e5de756-5489-4d90-9556-821acf06d3e5.fq
+      size: 66265
+    0ed12cd1-77ee-4483-8fef-dd12bcc8e4eemaq: *id139
+    2bc841a7-b218-4434-a28f-ce993d056206maqindex: *id140
+  output:
+    1938d13c-8c21-4f7e-a636-d517a425d0f0.bfq:
+      type: normal
+      size: 8339
+  next:
+    type: pass
+    nodes:
+    - map_00000083
+- name: map_00000083
+  source: map_00000083
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    1938d13c-8c21-4f7e-a636-d517a425d0f0.bfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 1938d13c-8c21-4f7e-a636-d517a425d0f0.bfq
+      size: 8339
+    01d30158-6397-49a8-8c7b-bdc681d09933maq: *id141
+    adced4db-6d45-4af3-bfa5-b61e637b4e1bmaqindex: *id142
+    59da74b8-4528-4afa-aafe-80c0d7d2b940.bfa: *id143
+  output:
+    877eb060-59a4-4800-a7c3-bd8ed6937fe5.map:
+      type: normal
+      size: 27023
+  next:
+    type: pass
+    nodes:
+    - mapmerge_00000088
+- name: filtercontams_00000084
+  source: filtercontams_00000084
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    cbe8d9d7-bf1e-4e6d-8c79-3f0814931999.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: cbe8d9d7-bf1e-4e6d-8c79-3f0814931999.sfq
+      size: 391816
+  output:
+    9c574ef4-700f-43d5-8dff-7a5467b548f3.sfq:
+      type: normal
+      size: 40817
+  next:
+    type: pass
+    nodes:
+    - sol2sanger_00000085
+- name: sol2sanger_00000085
+  source: sol2sanger_00000085
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    9c574ef4-700f-43d5-8dff-7a5467b548f3.sfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 9c574ef4-700f-43d5-8dff-7a5467b548f3.sfq
+      size: 40817
+    d8941ab9-5324-4bff-b121-14e7a3363d81maq: *id144
+    28e253e3-7222-44a3-9fc4-9c1ca5e4ece6maqindex: *id145
+  output:
+    b00fd42c-1940-48f8-bd6a-32af99c54b2c.fq:
+      type: normal
+      size: 167335
+  next:
+    type: pass
+    nodes:
+    - fast2bfq_00000086
+- name: fast2bfq_00000086
+  source: fast2bfq_00000086
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    b00fd42c-1940-48f8-bd6a-32af99c54b2c.fq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: b00fd42c-1940-48f8-bd6a-32af99c54b2c.fq
+      size: 167335
+    7346a750-641c-4e91-8fe7-09171b7b7adbmaq: *id146
+    9f9e93ec-a0e1-4dc7-a176-066668a769fcmaqindex: *id147
+  output:
+    a2790e76-fe59-4443-95a3-9d48adb3d5de.bfq:
+      type: normal
+      size: 72581
+  next:
+    type: pass
+    nodes:
+    - map_00000087
+- name: map_00000087
+  source: map_00000087
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    a2790e76-fe59-4443-95a3-9d48adb3d5de.bfq:
+      type: pass
+      value:
+        function: INPUT
+        parameter: a2790e76-fe59-4443-95a3-9d48adb3d5de.bfq
+      size: 72581
+    657f35f5-67a8-48b4-ba61-eac91b486bbfmaq: *id148
+    e9a474ee-3387-402e-8e07-dcf815f5f772maqindex: *id149
+    5cf9ca72-af9c-4899-b81c-e20bf427ebbd.bfa: *id150
+  output:
+    1776ba79-c416-4f00-84eb-497c2c733c7f.map:
+      type: normal
+      size: 13421
+  next:
+    type: pass
+    nodes:
+    - mapmerge_00000088
+- name: mapmerge_00000088
+  source: mapmerge_00000088
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    f2221a72-fe10-4bae-a053-905f7ebb72da.map:
+      type: pass
+      value:
+        function: INPUT
+        parameter: f2221a72-fe10-4bae-a053-905f7ebb72da.map
+      size: 40902
+    24588287-943f-461f-9a07-80eeb47bc477.map:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 24588287-943f-461f-9a07-80eeb47bc477.map
+      size: 31396
+    4c027b04-2afb-48b3-8531-a918b005701c.map:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 4c027b04-2afb-48b3-8531-a918b005701c.map
+      size: 30650
+    877eb060-59a4-4800-a7c3-bd8ed6937fe5.map:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 877eb060-59a4-4800-a7c3-bd8ed6937fe5.map
+      size: 27023
+    1776ba79-c416-4f00-84eb-497c2c733c7f.map:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 1776ba79-c416-4f00-84eb-497c2c733c7f.map
+      size: 13421
+    0192bfad-98c2-4342-8e8f-d4e3539e70e0maq: *id151
+    4a759308-f3f4-4f0a-8911-9fcf4774e4aamaqindex: *id152
+  output:
+    cd0c7d1f-c92d-48f3-86f2-f2993171161f.map:
+      type: normal
+      size: 6105487
+  next:
+    type: pass
+    nodes:
+    - mapmerge_00000089
+- name: mapmerge_00000089
+  source: mapmerge_00000089
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    57b0a346-198c-4092-be8f-52718c35eb7a.map:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 57b0a346-198c-4092-be8f-52718c35eb7a.map
+      size: 6140134
+    4c9682d4-1351-4cf1-8601-d7a308e425df.map:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 4c9682d4-1351-4cf1-8601-d7a308e425df.map
+      size: 6093401
+    c9d44aa3-221d-4eaf-a43f-6fb8f4d5c7b0.map:
+      type: pass
+      value:
+        function: INPUT
+        parameter: c9d44aa3-221d-4eaf-a43f-6fb8f4d5c7b0.map
+      size: 6044780
+    cd0c7d1f-c92d-48f3-86f2-f2993171161f.map:
+      type: pass
+      value:
+        function: INPUT
+        parameter: cd0c7d1f-c92d-48f3-86f2-f2993171161f.map
+      size: 6105487
+    8e31d5b7-daec-4ff2-bb4a-f7444b340744maq: *id153
+    ee60b7c7-14af-43ac-9ac4-689c517723b0maqindex: *id154
+  output:
+    31db8bfd-cce0-4a8f-97c6-e9ca0c74cb9a.map:
+      type: normal
+      size: 5953999
+  next:
+    type: pass
+    nodes:
+    - chr21_00000090
+- name: chr21_00000090
+  source: chr21_00000090
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    31db8bfd-cce0-4a8f-97c6-e9ca0c74cb9a.map:
+      type: pass
+      value:
+        function: INPUT
+        parameter: 31db8bfd-cce0-4a8f-97c6-e9ca0c74cb9a.map
+      size: 5953999
+    a2de9639-788b-40a3-adca-a3707e941c54maq: *id155
+    352f9c4d-4e71-47ef-a8f4-9a8bdf213f89maqindex: *id156
+  output:
+    e9d10a74-d423-4c02-9400-aefd691c4eb9.map:
+      type: normal
+      size: 639863
+  next:
+    type: pass
+    nodes:
+    - pileup_00000091
+- name: pileup_00000091
+  source: pileup_00000091
+  runtime: 1
+  scale: 3
+  mem_usage: 0.25
+  input:
+    e9d10a74-d423-4c02-9400-aefd691c4eb9.map:
+      type: pass
+      value:
+        function: INPUT
+        parameter: e9d10a74-d423-4c02-9400-aefd691c4eb9.map
+      size: 639863
+    2a3fcae7-2e7f-4122-aa34-aff7a6d9b76cmaq: *id157
+    4fb2efcd-b8db-4848-9d53-92e39c1b5ef6maqindex: *id158
+    22521a76-decb-4d3d-a877-559615f7a41c.bfa: *id159
+  output:
+    efe06cc2-a806-4236-a82b-0282c945d023.pileup:
+      type: normal
+      size: 483573
+  next:
+    type: pass
+    nodes: []

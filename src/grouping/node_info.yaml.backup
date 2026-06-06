@@ -1,0 +1,4 @@
+nodes:
+  - worker_address: 192.168.5.58:8000
+    scale_limit: 1000
+

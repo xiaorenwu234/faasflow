@@ -1,0 +1,158 @@
+from gevent import monkey
+
+monkey.patch_all()
+import os
+import gevent
+import json
+from typing import Dict
+import sys
+
+sys.path.append("../../config")
+import config
+from workersp import WorkerSPManager
+from mastersp import MasterSPManager
+import docker
+from flask import Flask, request
+
+app = Flask(__name__)
+docker_client = docker.from_env()
+container_names = []
+
+
+class Dispatcher:
+    """Dispatcher 用于管理所有的工作流状态，并负责触发 func 的运行"""
+
+    def __init__(
+        self, data_mode: str, control_mode: str, info_addrs: Dict[str, str]
+    ) -> None:
+        self.managers = {}
+        if control_mode == "WorkerSP":
+            # 下面的 sys.argv[1] 和 sys.argv[2] 分别是 IP 和端口
+            # 在 python3 proxy.py <worker_ip> <worker_port> 的时候传入
+            self.managers = {
+                name: WorkerSPManager(
+                    sys.argv[1] + ":" + sys.argv[2], name, data_mode, addr
+                )
+                for name, addr in info_addrs.items()
+            }
+        elif control_mode == "MasterSP":
+            self.managers = {
+                name: MasterSPManager(
+                    sys.argv[1] + ":" + sys.argv[2], name, data_mode, addr
+                )
+                for name, addr in info_addrs.items()
+            }
+
+    def get_state(self, workflow_name: str, request_id: str):
+        """获取工作流的状态"""
+        return self.managers[workflow_name].get_state(request_id)
+
+    def trigger_function(
+        self,
+        workflow_name: str,
+        state,
+        function_name: str,
+        cold_start: bool,
+        sandbox_type: str,
+        no_parent_execution: bool,
+    ):
+        """触发 func 的运行"""
+        self.managers[workflow_name].trigger_function(
+            state, function_name, cold_start, sandbox_type, no_parent_execution
+        )
+
+    def clear_mem(self, workflow_name, request_id):
+        self.managers[workflow_name].clear_mem(request_id)
+
+    def clear_db(self, workflow_name, request_id):
+        self.managers[workflow_name].clear_db(request_id)
+
+    def del_state(self, workflow_name, request_id, master):
+        self.managers[workflow_name].del_state(request_id, master)
+
+
+dispatcher = Dispatcher(
+    data_mode=config.DATA_MODE,
+    control_mode=config.CONTROL_MODE,
+    info_addrs=config.FUNCTION_INFO_ADDRS,
+)
+
+app = Flask(__name__)
+
+
+# a new request from outside
+# the previous function was done
+@app.route("/request", methods=["POST"])
+def req():
+    data: Dict = request.get_json(force=True, silent=True)  # type: ignore
+    request_id = data["request_id"]
+    workflow_name = data["workflow_name"]
+    function_name = data["function_name"]
+    no_parent_execution: bool = data["no_parent_execution"]
+    cold_start: bool = data["cold_start"]
+    sandbox_type: str = data["sandbox_type"]
+
+    # 获取工作流的状态，并触发 func
+    state = dispatcher.get_state(workflow_name, request_id)
+    dispatcher.trigger_function(
+        workflow_name,
+        state,
+        function_name,
+        cold_start,
+        sandbox_type,
+        no_parent_execution,
+    )
+    return json.dumps({"status": "ok"})
+
+
+@app.route("/clear", methods=["POST"])
+def clear():
+    data = request.get_json(force=True, silent=True)
+    workflow_name = data["workflow_name"]
+    request_id = data["request_id"]
+    master = False
+    if "master" in data:
+        master = True
+        dispatcher.clear_db(
+            workflow_name, request_id
+        )  # optional: clear results in center db
+    dispatcher.clear_mem(workflow_name, request_id)  # must clear memory after each run
+    dispatcher.del_state(
+        workflow_name, request_id, master
+    )  # and remove state for every node
+    return json.dumps({"status": "ok"})
+
+
+@app.route("/info", methods=["GET"])
+def info():
+    return json.dumps(container_names)
+
+
+@app.route("/clear_container", methods=["GET"])
+def clear_container():
+    print("clearing containers")
+    os.system("docker rm -f $(docker ps -aq --filter label=workflow)")
+    return json.dumps({"status": "ok"})
+
+
+GET_NODE_INFO_INTERVAL = 0.1
+
+
+def get_container_names():
+    gevent.spawn_later(get_container_names)
+    global container_names
+    container_names = [
+        container.attrs["Name"] for container in docker_client.containers.list()
+    ]
+
+
+from gevent.pywsgi import WSGIServer
+import logging
+
+if __name__ == "__main__":
+    logging.basicConfig(
+        format="%(asctime)s %(message)s", datefmt="%H:%M:%S", level="INFO"
+    )
+    server = WSGIServer((sys.argv[1], int(sys.argv[2])), app)
+    server.serve_forever()
+    gevent.spawn_later(GET_NODE_INFO_INTERVAL)

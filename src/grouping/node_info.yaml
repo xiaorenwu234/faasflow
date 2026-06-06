@@ -1,0 +1,5 @@
+nodes:
+- worker_address: 192.168.103.113:8000
+  scale_limit: 120
+- worker_address: 192.168.103.115:8000
+  scale_limit: 120

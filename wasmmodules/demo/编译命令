@@ -1,0 +1,8 @@
+正常编译将不导出 work:
+emcc demo.c -o demo.wasm
+
+
+只导出 work:
+emcc demo.c -O2 -s SIDE_MODULE=1 -s EXPORTED_FUNCTIONS='["_work"]' -o work.wasm
+
+emcc -O3 -s STANDALONE_WASM=1 -s EXPORTED_FUNCTIONS="['_main']" -s IMPORTED_MEMORY=1 -s ALLOW_MEMORY_GROWTH=1 -s ERROR_ON_UNDEFINED_SYMBOLS=0 -o main.wasm main.cpp
